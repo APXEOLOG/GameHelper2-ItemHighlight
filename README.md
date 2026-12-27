@@ -2,6 +2,8 @@
 
 A GameHelper2 plugin that marks items in your inventory and stash that match your rules with a thin border, a price tag or the orb to use next, like a loot filter for items you already have.
 
+![What the marks mean, how to set the plugin up, and how to make your own rules](docs/infographic.png)
+
 - Open the inventory and click **Highlight** next to it, or click **Open rules and filters** in the plugin's settings.
 - A rule can ask for item types, rarities and mods. Mods are searched by the text the game shows, and each can have a minimum roll.
 - A mod is **must have**, **one of** (with "at least N" of them), **must not** or **adds to sum**.
