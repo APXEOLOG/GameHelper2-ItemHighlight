@@ -1,0 +1,778 @@
+mod	slot	text	numbers	rolls on
+ChanceToRefund40PercentGlory	prefix	#% chance for Skills to retain 40% of Glory on use	20 to 75	Amulet
+BodyArmourFromBodyArmour	prefix	#% increased Armour from Equipped Body Armour	35 to 50	Amulet
+GlobalDeflectionRating	prefix	#% increased Deflection Rating	10 to 20	Amulet
+MaximumEnergyShieldFromBodyArmour	prefix	#% increased Energy Shield from Equipped Body Armour	35 to 50	Amulet
+EvasionRatingFromBodyArmour	prefix	#% increased Evasion Rating from Equipped Body Armour	35 to 50	Amulet
+AllDefences	prefix	#% increased Global Armour, Evasion and Energy Shield	15 to 30	Amulet
+SpellDamage	prefix	#% increased Spell Damage	6 to 45	Amulet
+MaximumLifeIncreasePercent	prefix	#% increased maximum Life	1 to 15	Amulet
+MaximumManaIncreasePercent	prefix	#% increased maximum Mana	1 to 15	Amulet
+EnergyShield	prefix	+# to maximum Energy Shield	8 to 89	Amulet
+InvocatedSpellHalfEnergyChance	prefix	Invocated Spells have #% chance to consume half as much Energy	10 to 20	Amulet
+HeraldReservationEfficiency	suffix	#% increased Reservation Efficiency of Herald Skills	10 to 20	Amulet
+GlobalSkillGemLevel	suffix	+# to Level of all Skills	1 to 1	Amulet
+GlobalIncreaseTrapSkillGemLevel	suffix	+# to Level of all Trap Skills	1 to 3	Amulet
+GlobalIncreaseWarcrySkillGemLevel	suffix	+# to Level of all Warcry Skill Gems	2 to 3	Amulet
+GlobalSkillGemQuality	suffix	+#% to Quality of all Skills	3 to 12	Amulet
+AuraMagnitude	suffix	Aura Skills have #% increased Magnitudes	8 to 16	Amulet
+GlobalItemAttributeRequirements	suffix	Equipment and Skill Gems have #% reduced Attribute Requirements	10 to 15	Amulet
+GainDarknessOnHitWithChaosSkills	suffix	Gain # Darkness on Hit with Chaos Skills	1 to 1	Amulet
+ConquerorsImpurity	suffix	Grants Skill: Impurity		Amulet
+ConquerorsSigilOfPower	suffix	Grants Skill: Sigil of Power		Amulet
+ConquerorsSpellslinger	suffix	Grants Skill: Spellslinger		Amulet
+ConquerorsUnleash	suffix	Grants Skill: Unleash		Amulet
+MinionCooldownRecoveryRate	suffix	Minions have #% increased Cooldown Recovery Rate	12 to 29	Amulet
+OpeningStrikeLifeLeech	suffix	Opening Blows Leech #% of Physical Attack Damage as Life	30 to 30	Amulet
+VorticesCanBeBoostedByBloodGround	suffix	Skills which can be boosted by Elemental Ground Surfaces can / also be Boosted by Blood Ground		Amulet
+BlindOnWarcry	suffix	Warcries inflict Blind		Amulet
+CharmChargeGeneration	prefix	Charms gain # charges per Second	0.08 to 0.27	Amulet,Belt
+LifeFlaskChargeGeneration	prefix	Life Flasks gain # charges per Second	0.08 to 0.2	Amulet,Belt
+ManaFlaskChargeGeneration	prefix	Mana Flasks gain # charges per Second	0.08 to 0.2	Amulet,Belt
+Dexterity	suffix	+# to Dexterity	4 to 36	Amulet,Belt,Body Armour,Boots,Bow,Buckler,Claw,Crossbow,Dagger,Gloves,Helmet,Jewel,One Hand Sword,Quiver,Ring,Spear,Targe,TrapTool,Two Hand Sword,Warstaff
+ChaosResistance	suffix	+#% to Chaos Resistance	3 to 47	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Jewel,Ring,Targe,TowerShield
+ColdResistance	suffix	+#% to Cold Resistance	5 to 45	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Jewel,Ring,Targe,TowerShield
+FireResistance	suffix	+#% to Fire Resistance	5 to 45	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Jewel,Ring,Targe,TowerShield
+LightningResistance	suffix	+#% to Lightning Resistance	5 to 45	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Jewel,Ring,Targe,TowerShield
+DexterityAndIntelligence	suffix	+# to Dexterity and Intelligence	9 to 15	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Ring,Targe,TowerShield
+StrengthAndDexterity	suffix	+# to Strength and Dexterity	9 to 15	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Ring,Targe,TowerShield
+StrengthAndIntelligence	suffix	+# to Strength and Intelligence	9 to 15	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Ring,Targe,TowerShield
+ColdAndChaosDamageResistance	suffix	+#% to Cold and Chaos Resistances	3 to 31	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Ring,Targe,TowerShield
+FireAndChaosDamageResistance	suffix	+#% to Fire and Chaos Resistances	3 to 31	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Ring,Targe,TowerShield
+LightningAndChaosDamageResistance	suffix	+#% to Lightning and Chaos Resistances	3 to 31	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Focus,Gloves,Helmet,Ring,Targe,TowerShield
+IncreasedLife	prefix	+# to maximum Life	10 to 250	Amulet,Belt,Body Armour,Boots,Buckler,CrestShield,Gloves,Helmet,Ring,Targe,TowerShield
+Strength	suffix	+# to Strength	4 to 36	Amulet,Belt,Body Armour,Boots,CrestShield,Crossbow,Flail,Gloves,Helmet,Jewel,One Hand Axe,One Hand Mace,One Hand Sword,Ring,Sceptre,Spear,Talisman,Targe,TowerShield,Two Hand Axe,Two Hand Mace,Two Hand Sword
+Intelligence	suffix	+# to Intelligence	4 to 36	Amulet,Belt,Body Armour,Boots,CrestShield,Dagger,Flail,Focus,Gloves,Helmet,Jewel,Ring,Sceptre,Staff,Talisman,TrapTool,Wand,Warstaff
+LifeRegeneration	suffix	# Life Regeneration per second	1 to 36	Amulet,Belt,Body Armour,Boots,Helmet,Ring
+IncreasedMana	prefix	+# to maximum Mana	10 to 328	Amulet,Belt,Boots,Focus,Gloves,Helmet,Quiver,Ring,Sceptre,Staff,Wand
+ManaRegeneration	suffix	#% increased Mana Regeneration Rate	1 to 104	Amulet,Belt,Focus,Helmet,Jewel,Ring,Sceptre,Staff,Wand
+GlobalPhysicalDamageReductionRatingPercent	prefix	#% increased Armour	2 to 50	Amulet,Belt,Jewel
+GlobalEvasionRatingPercent	prefix	#% increased Evasion Rating	2 to 50	Amulet,Belt,Jewel
+GlobalEnergyShieldPercent	prefix	#% increased maximum Energy Shield	2 to 50	Amulet,Belt,Jewel
+PercentDamageGoesToMana	suffix	#% of Damage taken Recouped as Mana	10 to 45	Amulet,Body Armour,Buckler,CrestShield,Targe,TowerShield
+MaximumElementalResistance	suffix	+#% to all Maximum Elemental Resistances	1 to 2	Amulet,Body Armour,Buckler,CrestShield,Targe,TowerShield
+DamageTakenGainedAsLife	suffix	#% of Damage taken Recouped as Life	10 to 24	Amulet,Body Armour,CrestShield,Helmet,Targe,TowerShield
+BaseSpirit	prefix	+# to Spirit	10 to 61	Amulet,Body Armour,Helmet,Staff
+DamageRemovedFromManaBeforeLife	suffix	#% of Damage is taken from Mana before Life	1 to 20	Amulet,Body Armour,Jewel
+ItemFoundRarityIncrease	suffix	#% increased Rarity of Items found	6 to 25	Amulet,Boots,Gloves,Helmet,Ring
+GlobalIncreaseMeleeSkillGemLevel	suffix	+# to Level of all Melee Skills	1 to 4	Amulet,Claw,Dagger,Flail,Gloves,One Hand Axe,One Hand Mace,One Hand Sword,Spear
+AllResistances	suffix	+#% to all Elemental Resistances	3 to 30	Amulet,CrestShield,Ring
+RemnantEffect	prefix	Remnants you create have #% increased effect	8 to 15	Amulet,Dagger,Ring
+GlobalIncreaseSpellSkillGemLevel	suffix	+# to Level of all Spell Skills	1 to 3	Amulet,Focus
+GlobalIncreaseMinionSpellSkillGemLevel	suffix	+# to Level of all Minion Skills	1 to 3	Amulet,Focus,Helmet
+IncreasedCastSpeed	suffix	#% increased Cast Speed	1 to 48	Amulet,Focus,Jewel,Ring,Staff,Wand
+CriticalStrikeChance	suffix	#% increased Critical Hit Chance	4 to 40	Amulet,Gloves,Helmet
+IncreasedAccuracy	prefix	+# to Accuracy Rating	11 to 550	Amulet,Gloves,Helmet,Quiver,Ring
+LifeLeechPermyriad	suffix	Leech #% of Physical Attack Damage as Life	3 to 16	Amulet,Gloves,Ring
+ManaLeechPermyriad	suffix	Leech #% of Physical Attack Damage as Mana	2 to 8.9	Amulet,Gloves,Ring
+CriticalStrikeMultiplier	suffix	#% increased Critical Damage Bonus	6 to 39	Amulet,Helmet,Jewel,Quiver,Ring
+ItemFoundRarityIncreasePrefix	prefix	#% increased Rarity of Items found	8 to 25	Amulet,Helmet,Ring
+GlobalCooldownRecovery	suffix	#% increased Cooldown Recovery Rate	1 to 36	Amulet,Jewel,Ring
+SkillEffectDuration	suffix	#% increased Skill Effect Duration	3 to 40	Amulet,Jewel,Ring
+ManaGainedOnKillPercentage	suffix	Recover #% of maximum Mana on Kill	1 to 3	Amulet,Jewel,Ring
+GlobalIncreaseProjectileSkillGemLevel	suffix	+# to Level of all Projectile Skills	1 to 3	Amulet,Quiver
+IncreasedSkillSpeed	suffix	#% increased Skill Speed	3 to 6	Amulet,Quiver,Ring
+AttackDamageOnLowLife	prefix	#% increased Attack Damage while on Low Life	15 to 30	Amulet,Ring
+IncreasedSpellDamageOnFullEnergyShield	prefix	#% increased Spell Damage while on Full Energy Shield	15 to 25	Amulet,Ring
+AllAttributes	suffix	+# to all Attributes	2 to 30	Amulet,Ring
+RecoverPercentMaxLifeOnKill	suffix	Recover #% of maximum Life on Kill	2 to 3	Amulet,Ring
+RemnantPickupRadiusIncrease	suffix	Remnants can be collected from #% further away	12 to 51	Amulet,Ring
+ElementalExposureEffect	suffix	#% increased Exposure Effect	10 to 55	Amulet,Ring,Staff,Wand
+IncreasedMinionDamageIfYouHitEnemy	prefix	Minions deal #% increased Damage if you've Hit Recently	15 to 79	Amulet,Ring,Talisman
+MaximumEnduranceCharges	corrupted	+# to Maximum Endurance Charges	1 to 1	Belt
+ThornsFirePerOneHundredLife	prefix	# to # Fire Thorns damage per 100 maximum Life	2 to 2; 4 to 4	Belt
+CharmChanceToNotConsumeCharges	prefix	#% chance for Charms you use to not consume Charges	10 to 18	Belt
+FlaskChanceToNotConsumeCharges	prefix	#% chance for Flasks you use to not consume Charges	10 to 18	Belt
+BeltIncreasedCharmDuration	prefix	#% increased Charm Effect Duration	4 to 33	Belt
+BeltFlaskLifeRecoveryRate	prefix	#% increased Flask Life Recovery rate	5 to 40	Belt
+BeltFlaskManaRecoveryRate	prefix	#% increased Flask Mana Recovery rate	5 to 40	Belt
+LifeRegenerationRateDuringFlaskEffect	prefix	#% increased Life Regeneration rate during Effect of any Life Flask	20 to 30	Belt
+PhysicalDamageReductionRating	prefix	+# to Armour	12 to 351	Belt
+AllFlaskChargeGeneration	prefix	Flasks gain # charges per Second	0.3 to 1	Belt
+GainPercentManaAsArmour	prefix	Gain #% of Maximum Mana as Armour	6 to 12	Belt
+BeltIncreasedCharmChargesGained	suffix	#% increased Charm Charges gained	5 to 40	Belt
+BeltIncreasedFlaskChargesGained	suffix	#% increased Flask Charges gained	5 to 40	Belt
+IncreasedLeftRingBonuses	suffix	#% increased bonuses gained from left Equipped Ring	15 to 20	Belt
+IncreasedRightRingBonuses	suffix	#% increased bonuses gained from right Equipped Ring	15 to 20	Belt
+BeltReducedCharmChargesUsed	suffix	#% reduced Charm Charges used	8 to 25	Belt
+BeltReducedFlaskChargesUsed	suffix	#% reduced Flask Charges used	8 to 25	Belt
+SlowEffectIfCharmedRecently	suffix	#% reduced Slowing Potency of Debuffs on You if you've used a Charm Recently	17 to 25	Belt
+GlobalAdditionalCharm	suffix	+# Charm Slot	1 to 1	Belt
+ThornsCriticalStrikeChance	suffix	+#% to Thorns Critical Hit Chance	2 to 4	Belt
+ConquerorsPurityOfFire	suffix	Grants Skill: Purity of Fire		Belt
+ConquerorsPurityOfice	suffix	Grants Skill: Purity of Ice		Belt
+ConquerorsPurityOfLightning	suffix	Grants Skill: Purity of Lightning		Belt
+UniqueMagesLegacy01	suffix	Legacy of Legacy of &lt;Utility Flask&gt;		Belt
+GrantsTriggerBloodNovaOnUsingLifeFlask	suffix	Trigger Blood Nova when you use a Life Flask		Belt
+ReducedBleedDuration	suffix	#% reduced Duration of Bleeding on You	20 to 60	Belt,Body Armour,Boots
+ReducedPoisonDuration	suffix	#% reduced Poison Duration on you	10 to 60	Belt,Body Armour,Boots
+StunThreshold	suffix	+# to Stun Threshold	6 to 352	Belt,Body Armour,Boots,Buckler,CrestShield,Targe,TowerShield
+ThornsPhysicalDamage	prefix	# to # Physical Thorns damage	1 to 151; 3 to 220	Belt,Body Armour,Buckler,CrestShield,Targe,TowerShield
+ReducedIgniteDurationOnSelf	suffix	#% reduced Ignite Duration on you	20 to 30	Belt,Boots
+MaximumFireResist	suffix	+#% to Maximum Fire Resistance	1 to 3	Belt,Buckler,CrestShield,Jewel,Targe,TowerShield
+LocalIncreasedArmourAndBase	prefix	#% increased Armour / +# to Armour	6 to 42; 5 to 95	Body Armour
+LocalIncreasedArmourAndEnergyShieldAndBase	prefix	#% increased Armour and Energy Shield / +# to Armour / +# to maximum Energy Shield	6 to 42; 3 to 52; 2 to 15	Body Armour
+LocalIncreasedArmourAndEvasionAndBase	prefix	#% increased Armour and Evasion / +# to Armour / +# to Evasion Rating	6 to 42; 3 to 52; 2 to 50	Body Armour
+LocalIncreasedEnergyShieldAndBase	prefix	#% increased Energy Shield / +# to maximum Energy Shield	6 to 42; 4 to 30	Body Armour
+LocalIncreasedEvasionAndBase	prefix	#% increased Evasion Rating / +# to Evasion Rating	6 to 42; 4 to 90	Body Armour
+LocalIncreasedEvasionAndEnergyShieldAndBase	prefix	#% increased Evasion and Energy Shield / +# to Evasion Rating / +# to maximum Energy Shield	6 to 42; 2 to 50; 2 to 15	Body Armour
+CompanionReservationEfficiency	suffix	#% increased Reservation Efficiency of Companion Skills	12 to 18	Body Armour
+ElementalDamageRecoupedAsMana	suffix	#% of Elemental Damage taken Recouped as Life	15 to 20	Body Armour
+AssassinCoinSustainablePractices	suffix	#% of Evasion Rating also grants Elemental Damage reduction	10 to 15	Body Armour
+ArmourBreakTaken	suffix	#% reduced Armour Break taken	100 to 100	Body Armour
+ReducedBurnDuration	suffix	#% reduced Ignite Duration on you	36 to 60	Body Armour
+MaximumEnergyShieldAsPercentageOfLife	suffix	Gain #% of maximum Life as Extra maximum Energy Shield	5 to 10	Body Armour
+ConquerorsHeartOfIce	suffix	Grants Skill: Heart of Ice		Body Armour
+ConquerorsWitheringPresence	suffix	Grants Skill: Withering Presence		Body Armour
+DeflectDamageTaken	suffix	Prevent +#% of Damage from Deflected Hits	3 to 7	Body Armour
+LocalAttributeRequirements	suffix	#% reduced Attribute Requirements	10 to 35	Body Armour,Boots,Bow,Buckler,Claw,CrestShield,Crossbow,Dagger,FishingRod,Flail,Focus,Gloves,Helmet,One Hand Axe,One Hand Mace,One Hand Sword,Sceptre,Spear,Staff,Talisman,Targe,TowerShield,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Wand,Warstaff
+LocalEvasionRating	prefix	+# to Evasion Rating	11 to 300	Body Armour,Boots,Buckler,Gloves,Helmet
+EvasionAppliesToDeflection	suffix	Gain Deflection Rating equal to #% of Evasion Rating	8 to 26	Body Armour,Boots,Buckler,Gloves,Helmet,Targe
+LocalEvasionRatingIncreasePercent	prefix	#% increased Evasion Rating	15 to 110	Body Armour,Boots,Buckler,Gloves,Helmet,TowerShield
+EnergyShieldRegeneration	suffix	#% increased Energy Shield Recharge Rate	2 to 27	Body Armour,Boots,CrestShield,Focus,Gloves,Helmet
+LocalBaseArmourAndEnergyShield	prefix	+# to Armour / +# to maximum Energy Shield	9 to 170; 5 to 48	Body Armour,Boots,CrestShield,Gloves,Helmet
+ArmourAppliesToElementalDamage	suffix	+#% of Armour also applies to Elemental Damage	14 to 50	Body Armour,Boots,CrestShield,Gloves,Helmet,Targe,TowerShield
+LocalArmourAndEnergyShield	prefix	#% increased Armour and Energy Shield	15 to 110	Body Armour,Boots,CrestShield,Gloves,Helmet,TowerShield
+LocalEnergyShield	prefix	+# to maximum Energy Shield	10 to 96	Body Armour,Boots,Focus,Gloves,Helmet
+LocalEnergyShieldPercent	prefix	#% increased Energy Shield	15 to 110	Body Armour,Boots,Focus,Gloves,Helmet,TowerShield
+LocalArmourAndEvasionAndEnergyShield	prefix	#% increased Armour, Evasion and Energy Shield	15 to 110	Body Armour,Boots,Gloves,Helmet
+LocalBaseEvasionRatingAndEnergyShield	prefix	+# to Evasion Rating / +# to maximum Energy Shield	6 to 161; 5 to 48	Body Armour,Boots,Gloves,Helmet
+LocalBaseArmourAndEvasionRating	prefix	+# to Armour / +# to Evasion Rating	9 to 170; 6 to 161	Body Armour,Boots,Gloves,Helmet,Targe
+LocalArmourAndEvasion	prefix	#% increased Armour and Evasion	15 to 110	Body Armour,Boots,Gloves,Helmet,Targe,TowerShield
+LocalPhysicalDamageReductionRatingPercent	prefix	#% increased Armour	15 to 110	Body Armour,Boots,Gloves,Helmet,TowerShield
+LocalEvasionAndEnergyShield	prefix	#% increased Evasion and Energy Shield	15 to 110	Body Armour,Boots,Gloves,Helmet,TowerShield
+LocalPhysicalDamageReductionRating	prefix	+# to Armour	16 to 310	Body Armour,Boots,Gloves,Helmet,TowerShield
+CorruptedBloodImmunity	suffix	Corrupted Blood cannot be inflicted on you		Body Armour,Boots,Jewel
+SpiritReservationEfficiency	suffix	#% increased Spirit Reservation Efficiency of Skills	4 to 12	Body Armour,Bow,Claw,Crossbow,Dagger,FishingRod,Flail,Helmet,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+ThornsDamageIncrease	prefix	#% increased Thorns damage	2 to 50	Body Armour,Buckler,CrestShield,Jewel,Targe,TowerShield
+ReducedCurseEffect	suffix	#% reduced effect of Curses on you	20 to 35	Body Armour,Buckler,CrestShield,Targe,TowerShield
+ChanceToTakeCriticalStrikeUpdated	suffix	Hits have #% reduced Critical Hit Chance against you	17 to 25	Body Armour,Buckler,CrestShield,Targe,TowerShield
+LocalIncreasedArmourAndLife	prefix	#% increased Armour / +# to maximum Life	6 to 42; 7 to 49	Body Armour,Gloves,Helmet
+LocalIncreasedArmourAndEnergyShieldAndLife	prefix	#% increased Armour and Energy Shield / +# to maximum Life	6 to 42; 7 to 49	Body Armour,Gloves,Helmet
+LocalIncreasedArmourAndEvasionAndLife	prefix	#% increased Armour and Evasion / +# to maximum Life	6 to 42; 7 to 49	Body Armour,Gloves,Helmet
+LocalIncreasedEnergyShieldAndLife	prefix	#% increased Energy Shield / +# to maximum Life	6 to 42; 7 to 49	Body Armour,Gloves,Helmet
+LocalIncreasedEvasionAndLife	prefix	#% increased Evasion Rating / +# to maximum Life	6 to 42; 7 to 49	Body Armour,Gloves,Helmet
+LocalIncreasedEvasionAndEnergyShieldAndLife	prefix	#% increased Evasion and Energy Shield / +# to maximum Life	6 to 42; 7 to 49	Body Armour,Gloves,Helmet
+ReducedPhysicalDamageTaken	suffix	#% additional Physical Damage Reduction	3 to 8	Body Armour,TowerShield
+LocalEnergyShieldAndStunThreshold	prefix	#% increased Energy Shield / +# to Stun Threshold	6 to 42; 8 to 136	Boots
+LocalEvasionAndEnergyShieldAndStunThreshold	prefix	#% increased Evasion and Energy Shield / +# to Stun Threshold	6 to 42; 8 to 136	Boots
+LifeRegenerationPlusPercentWhileMoving	suffix	#% increased Life Regeneration Rate while moving	40 to 50	Boots
+ManaCostEfficiencyIfDodgeRolledRecently	suffix	#% increased Mana Cost Efficiency if you have Dodge Rolled Recently	8 to 12	Boots
+ManaRegenerationWhileStationary	suffix	#% increased Mana Regeneration Rate while stationary	40 to 50	Boots
+ReducedChillDuration	suffix	#% reduced Chill Duration on you	36 to 60	Boots
+ReducedFreezeDuration	suffix	#% reduced Freeze Duration on you	36 to 60	Boots
+ReducedShockDuration	suffix	#% reduced Shock duration on you	36 to 60	Boots
+DodgeRollDistance	suffix	+# metres to Dodge Roll distance	0.1 to 0.5	Boots
+CannotBeFrozen	suffix	Cannot be Frozen		Boots
+ConquerorsDecompose	suffix	Grants Skill: Decompose		Boots
+ImmuneToChill	suffix	Immune to Chill		Boots
+LocalEvasionAndStunThreshold	prefix	#% increased Evasion Rating / +# to Stun Threshold	6 to 42; 8 to 136	Boots,Buckler
+MaximumLightningResistance	suffix	+#% to Maximum Lightning Resistance	1 to 3	Boots,Buckler,CrestShield,Jewel,Targe,TowerShield
+LocalArmourAndEnergyShieldAndStunThreshold	prefix	#% increased Armour and Energy Shield / +# to Stun Threshold	6 to 42; 8 to 136	Boots,CrestShield
+MovementVelocity	prefix	#% increased Movement Speed	1 to 35	Boots,Jewel
+FreezeThreshold	suffix	#% increased Freeze Threshold	2 to 30	Boots,Jewel
+IncreasedStunThreshold	suffix	#% increased Stun Threshold	1 to 60	Boots,Jewel
+SlowPotency	suffix	#% reduced Slowing Potency of Debuffs on You	2 to 30	Boots,Jewel
+LocalArmourAndEvasionAndStunThreshold	prefix	#% increased Armour and Evasion / +# to Stun Threshold	6 to 42; 8 to 136	Boots,Targe
+LocalArmourAndStunThreshold	prefix	#% increased Armour / +# to Stun Threshold	6 to 42; 8 to 136	Boots,TowerShield
+ChanceToGainNaturesArchon	suffix	#% chance to gain Nature's Archon when your Plants Overgrow	20 to 50	Bow
+ChanceToPoisonWithAttacks	suffix	Always Poison on Hit with Attacks		Bow
+AdditionalArrows	suffix	Bow Attacks fire an additional Arrow		Bow
+AttackRepeatChance	suffix	Repeatable Attacks have #% chance to Repeat an additional time	15 to 25	Bow
+LifeGainedFromEnemyDeath	suffix	Gain # Life per enemy killed	4 to 84	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,Gloves,One Hand Axe,One Hand Mace,One Hand Sword,Quiver,Ring,Spear,Staff,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Wand,Warstaff
+ManaGainedFromEnemyDeath	suffix	Gain # Mana per enemy killed	2 to 45	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,Gloves,One Hand Axe,One Hand Mace,One Hand Sword,Quiver,Ring,Spear,Staff,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Wand,Warstaff
+LifeCost	suffix	#% of Skill Mana Costs Converted to Life Costs	2 to 20	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,Jewel,One Hand Axe,One Hand Mace,One Hand Sword,Quiver,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalPhysicalDamagePercent	prefix	#% increased Physical Damage	15 to 179	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalIncreasedPhysicalDamagePercentAndAccuracyRating	prefix	#% increased Physical Damage / +# to Accuracy Rating	15 to 79; 16 to 200	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalAccuracyRating	prefix	+# to Accuracy Rating	11 to 650	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalColdPenetration	prefix	Hits with this Weapon Penetrate #% Cold Resistance	15 to 25	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalFirePenetration	prefix	Hits with this Weapon Penetrate #% Fire Resistance	15 to 25	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalLightningPenetration	prefix	Hits with this Weapon Penetrate #% Lightning Resistance	15 to 25	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalIncreasedAttackSpeed	suffix	#% increased Attack Speed	5 to 28	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+AttackSkillCostEfficiency	suffix	#% increased Cost Efficiency of Attacks	8 to 15	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalCriticalStrikeChance	suffix	#% increased Critical Hit Chance	10 to 66	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalLightRadiusAndAccuracy	suffix	#% increased Light Radius / +# to Accuracy Rating	5 to 15; 10 to 60	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalCriticalStrikeMultiplier	suffix	+#% to Critical Damage Bonus	5 to 25	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LifeGainPerTargetLocal	suffix	Grants # Life per Enemy Hit	2 to 5	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LifeLeechLocalPermyriad	suffix	Leeches #% of Physical Damage as Life	0.5 to 9.9	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+ManaLeechLocalPermyriad	suffix	Leeches #% of Physical Damage as Mana	4 to 8.9	Bow,Claw,Crossbow,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+IncreasedWeaponElementalDamagePercent	prefix	#% increased Elemental Damage with Attacks	19 to 139	Bow,Claw,Crossbow,Dagger,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalChaosDamage	prefix	Adds # to # Chaos damage	1 to 157; 3 to 239	Bow,Claw,Crossbow,Dagger,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalColdDamage	prefix	Adds # to # Cold Damage	1 to 114; 3 to 173	Bow,Claw,Crossbow,Dagger,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalFireDamage	prefix	Adds # to # Fire Damage	1 to 143; 3 to 216	Bow,Claw,Crossbow,Dagger,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalLightningDamage	prefix	Adds # to # Lightning Damage	1 to 18; 4 to 328	Bow,Claw,Crossbow,Dagger,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalPhysicalDamage	prefix	Adds # to # Physical Damage	1 to 51; 4 to 86	Bow,Claw,Crossbow,Dagger,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,TrapTool,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalChanceToMaim	corrupted	#% chance to Maim on Hit	10 to 15	Bow,Crossbow
+DamagingAilmentEffect	suffix	#% increased Magnitude of Damaging Ailments you inflict	20 to 64	Bow,Crossbow,Dagger,One Hand Sword,Spear,Staff,TrapTool,Two Hand Sword
+MovementVelocityPenaltyWhilePerformingAction	suffix	#% reduced Movement Speed Penalty from using Skills while moving	6 to 20	Bow,Crossbow,Spear
+GlobalIncreaseProjectileSkillGemLevelWeapon	suffix	+# to Level of all Projectile Skills	1 to 5	Bow,Crossbow,Spear
+GrantsTriggerToxicPustuleOnPoison	suffix	Trigger Toxic Pustule when you Poison an enemy		Bow,Dagger
+ImmobilisationBuildup	suffix	#% increased Immobilisation Buildup	10 to 34	Bow,Gloves,Spear
+QuiverModifierEffect	prefix	#% increased bonuses gained from Equipped Quiver	2 to 40	Bow,Jewel
+ChanceToPierce	suffix	+#% Surpassing chance to Pierce a target	6 to 100	Bow,Jewel,Quiver,Spear
+ChainFromTerrain	suffix	Projectiles have #% chance to Chain an additional time from terrain	1 to 35	Bow,Jewel,Quiver,Spear
+AdditionalFrenzyChargeChance	suffix	#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge	30 to 50	Bow,One Hand Sword,Spear,Two Hand Sword
+AdditionalArrowChanceCanExceed100%	suffix	Bow Attacks have +#% Surpassing chance to fire an additional Projectile	25 to 200	Bow,Quiver
+ProjectileDamageFar	prefix	Projectiles deal #% increased Damage with Hits against Enemies further than 6m	20 to 79	Bow,Quiver,Spear
+ChanceAttackFiresAdditionalProjectilesWhileMoving	suffix	Projectile Attacks have a #% chance to fire two additional Projectiles while moving	8 to 18	Bow,Quiver,Spear
+ProjectileCriticalHitChanceFar	suffix	Projectiles have #% increased Critical Hit Chance against Enemies further than 6m	18 to 34	Bow,Quiver,Spear
+IncreasedAttackAreaOfEffect	prefix	#% increased Area of Effect for Attacks	7 to 23	Bow,Spear
+LocalAttackSpeedAndAttackSpeedWithCompanion	suffix	#% increased Attack Speed / #% increased Attack Speed while your Companion is in your Presence	8 to 13; 8 to 13	Bow,Spear
+CompanionDamageAndDamageWithCompanion	prefix	Companions deal #% increased Damage / #% increased Damage while your Companion is in your Presence	40 to 59; 40 to 59	Bow,Spear,Talisman
+CompanionAndLocalAttackSpeed	suffix	#% increased Attack Speed / Companions have #% increased Attack Speed	12 to 18; 12 to 18	Bow,Spear,Talisman
+MaximumColdResist	suffix	+#% to Maximum Cold Resistance	1 to 3	Buckler,CrestShield,Helmet,Jewel,Targe,TowerShield
+LocalIncreasedBlockPercentage	prefix	#% increased Block chance	10 to 81	Buckler,CrestShield,Targe,TowerShield
+GainLifeOnBlock	suffix	# Life gained when you Block	5 to 100	Buckler,CrestShield,Targe,TowerShield
+GainManaOnBlock	suffix	# Mana gained when you Block	4 to 39	Buckler,CrestShield,Targe,TowerShield
+MaximumChaosResistance	suffix	+#% to Maximum Chaos Resistance	1 to 3	Buckler,CrestShield,Targe,TowerShield
+MaximumResistances	suffix	+#% to all maximum Resistances	1 to 1	Buckler,CrestShield,Targe,TowerShield
+MaximumBlockChance	suffix	+#% to maximum Block chance	1 to 3	Buckler,CrestShield,Targe,TowerShield
+ParryDuration	suffix	#% increased Parried Debuff Duration	25 to 35	Buckler,Targe,TowerShield
+ParryDebuffMagnitude	suffix	#% increased Parried Debuff Magnitude	20 to 30	Buckler,Targe,TowerShield
+LocalStunDamageIncrease	suffix	Causes #% increased Stun Buildup	20 to 80	Claw,Dagger,FishingRod,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Talisman,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+ArmourPercentAppliesToChaosDamage	suffix	+#% of Armour also applies to Chaos Damage	23 to 31	CrestShield,Helmet,Targe,TowerShield
+ElementalDamageTakenGoesToEnergyShield	suffix	#% of Elemental Damage taken Recouped as Energy Shield	10 to 20	CrestShield,Helmet,TowerShield
+PhysicalTakenAsLightningAndGlancingWhilActiveBlocking	suffix	#% of Physical damage taken as Lightning damage while Blocking / You take +#% of damage from Blocked Hits while Blocking	30 to 40; 8 to 15	CrestShield,Targe,TowerShield
+StunningHitsWithShieldSkillsFullyBreakArmour	suffix	Shield Skills fully Break Armour when they Heavy Stun targets		CrestShield,Targe,TowerShield
+HeavyStunDecayRate	suffix	Your Heavy Stun buildup empties #% faster	30 to 40	CrestShield,Targe,TowerShield
+EnergyShieldRechargeBlockedRecently	suffix	#% increased Energy Shield Recharge Rate if you've Blocked Recently	40 to 50	CrestShield,TowerShield
+GrenadeDamageLongFuse	prefix	#% increased Grenade Damage / #% increased Skill Effect Duration for Grenade Skills	101 to 121; 20 to 30	Crossbow
+AdditionalBallistaTotem	prefix	+# to Ballista Totem Limit	1 to 2	Crossbow
+MergingDoubleProjectiles	suffix	#% chance to double Projectiles of Merging Skills	15 to 25	Crossbow
+ChanceForInstantReload	suffix	#% chance when you Reload a Crossbow to be immediate	15 to 20	Crossbow
+GrenadeSkillCooldownSpeed	suffix	#% increased Cooldown Recovery Rate for Grenade Skills	4 to 40	Crossbow
+LocalReloadSpeed	suffix	#% increased Reload speed	17 to 25	Crossbow
+AttacksChainAdditionalTimes	suffix	Attacks Chain an additional time		Crossbow
+GrenadeProjectiles	suffix	Grenade Skills Fire an additional Projectile		Crossbow
+GrenadeCooldownUse	suffix	Grenade Skills have +# Cooldown Uses	1 to 3	Crossbow
+GrenadeAdditionalTriggerChance	suffix	Grenades have #% chance to activate a second time	15 to 25	Crossbow
+AdditionalAmmo	suffix	Loads an additional bolt		Crossbow
+CrossbowLastBoltBleeds	suffix	The final bolt of Crossbow Attacks inflicts Bleeding on Hit		Crossbow
+ProjectileDamageCloseRange	prefix	Projectiles deal #% increased Damage with Hits against Enemies within 2m	20 to 109	Crossbow,Quiver
+ProjectileCriticalDamageCloseRange	suffix	Projectiles have #% increased Critical Damage Bonus against Enemies within 2m	18 to 38	Crossbow,Quiver
+GrantsTriggerIceFragmentsOnHitVsFrozenEnemy	suffix	Trigger Ice Fragments when you Hit a Frozen enemy		Crossbow,Spear,Warstaff
+DamageWithShades	prefix	#% increased damage with Shades	60 to 79	Dagger
+DaggerChanceToDoubleProjectiles	prefix	Dagger Skills have #% chance to double number of Projectiles fired	15 to 25	Dagger
+ChanceForAdditionalRemnant	suffix	#% chance to create an additional Remnant	10 to 20	Dagger
+DaggerMeleeStrikeRange	suffix	+# metres to Melee Strike Range with Daggers	0.1 to 0.3	Dagger
+MaximumDarkness	suffix	+# to Maximum Darkness	3 to 10	Dagger
+AdditionalShadeLimit	suffix	+# to Shade Limit	1 to 1	Dagger
+CorruptedBloodFromAmbushGlobal	suffix	Ambushing Hits inflict Corrupted Blood equal to #% of Damage	30 to 50	Dagger
+EngulfInDarknessOnHitWithChaosSkills	suffix	Trigger Engulf In Darkness on Hit with Chaos Skills		Dagger
+AdditionalMaximumImpaleStacks	suffix	You can apply +# Maximum Impales on targets	20 to 30	Dagger
+LocalWeaponRangeIncrease	corrupted	#% increased Melee Strike Range with this weapon	10 to 20	Dagger,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+LocalRageOnHit	corrupted	Grants # Rage on Hit	1 to 1	Dagger,Flail,One Hand Axe,One Hand Mace,One Hand Sword,Spear,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+AmbushDamage	prefix	#% increased Damage with Ambushing Skills	2 to 79	Dagger,Jewel
+ShadeDuration	suffix	#% increased Shade duration	2 to 30	Dagger,Jewel
+ShadeLife	suffix	Shades have #% increased maximum Life	2 to 30	Dagger,Jewel
+ImpaleEffect	prefix	#% increased Impale Magnitude	2 to 30	Dagger,Jewel,TrapTool
+GrantsTriggerImpalingBladeOnHeavyStun	suffix	Trigger Impaling Blade when you Heavy Stun an enemy		Dagger,One Hand Sword,Two Hand Sword
+MapMonsterArmoured	suffix	Monsters are Armoured / #% more Waystones found in Area / #% more Magic and Rare Monsters / Rare Monsters have 18% more chance of Monster Modifiers	15 to 15; 18 to 18	ExpeditionLogbook,Map,MiscMapItem
+MapMonsterEvasive	suffix	Monsters are Evasive / #% more Waystones found in Area / #% more Pack size	15 to 15; 6 to 6	ExpeditionLogbook,Map,MiscMapItem
+MapMonsterEnergyShield	suffix	Monsters gain #% of maximum Life as Extra maximum Energy Shield / #% more Waystones found in Area / #% more Rarity of Items found in this Area	12 to 25; 15 to 15; 13 to 13	ExpeditionLogbook,Map,MiscMapItem
+MapPlayerElementalWeakness	suffix	Players are periodically Cursed with Elemental Weakness / #% more Waystones found in Area / #% more Rarity of Items found in this Area	20 to 20; 13 to 13	ExpeditionLogbook,Map,MiscMapItem
+MapPlayerEnfeeble	suffix	Players are periodically Cursed with Enfeeble / #% more Waystones found in Area / Monsters have #% more Effectiveness	20 to 20; 16 to 16	ExpeditionLogbook,Map,MiscMapItem
+MapPlayerTemporalChains	suffix	Players are periodically Cursed with Temporal Chains / #% more Waystones found in Area / #% more Pack size	20 to 20; 8 to 8	ExpeditionLogbook,Map,MiscMapItem
+FishingLineStrength	prefix	#% increased Fishing Line Strength	20 to 40	FishingRod
+FishingPoolConsumption	prefix	#% reduced Fishing Pool Consumption	15 to 30	FishingRod
+FishingLureType	prefix	Totemic Wood Lure		FishingRod
+FishingCastDistance	suffix	#% increased Fishing Range	30 to 50	FishingRod
+FishingQuantity	suffix	#% increased Quantity of Fish Caught	15 to 20	FishingRod
+FishingRarity	suffix	#% increased Rarity of Fish Caught	25 to 40	FishingRod
+FishingHookType	suffix	Eternal Iron Hook		FishingRod
+FocusMoreSpellDamage	prefix	#% more Spell Damage	10 to 21	Focus
+AbyssMoreSpellDamageIfWieldingMeleeWeapon	prefix	#% more Spell Damage while wielding a Melee Weapon	20 to 25	Focus
+AdditionalSpellTotem	prefix	+# to maximum number of Summoned Totems which cast Spells	1 to 1	Focus
+OfferingEffect	prefix	Offering Skills have #% increased Buff effect	12 to 30	Focus
+ChanceToGainAdditionalInfusion	suffix	#% chance when collecting an Elemental Infusion to gain an / additional Elemental Infusion of the same type	15 to 25	Focus
+ManaCostEfficiency	suffix	#% increased Mana Cost Efficiency	6 to 32	Focus,Gloves,Helmet,Quiver
+LocalIncreasedEnergyShieldAndMana	prefix	#% increased Energy Shield / +# to maximum Mana	6 to 42; 6 to 39	Focus,Helmet
+CurseDelay	suffix	#% faster Curse Activation	8 to 30	Focus,Jewel
+WeaponSpellDamage	prefix	#% increased Spell Damage	1 to 238	Focus,Jewel,Staff,Wand
+SpellLifeCostPercent	suffix	#% of Spell Mana Cost Converted to Life Cost	10 to 35	Focus,Staff
+SpellChanceToFireTwoAdditionalProjectiles	suffix	#% chance for Spell Skills to fire 2 additional Projectiles	10 to 35	Focus,Staff,Wand
+SpellCriticalStrikeChance	suffix	#% increased Critical Hit Chance for Spells	4 to 109	Focus,Staff,Wand
+SpellCriticalStrikeMultiplier	suffix	#% increased Critical Spell Damage Bonus	8 to 59	Focus,Staff,Wand
+CurseEffectiveness	suffix	#% increased Curse Magnitudes	2 to 29	Focus,Staff,Wand
+AbyssInvocationMoreSpellDamage	prefix	Invocated Spells deal #% more Damage	17 to 55	Focus,Wand
+SpellAreaOfEffectPercent	prefix	Spell Skills have #% increased Area of Effect	6 to 20	Focus,Wand
+MaximumFrenzyCharges	corrupted	+# to Maximum Frenzy Charges	1 to 1	Gloves
+GainArcaneSurgeOnCrit	suffix	#% chance to Gain Arcane Surge when you deal a Critical Hit	10 to 15	Gloves
+CastSpeedOnFullLife	suffix	#% increased Cast Speed when on Full Life	8 to 15	Gloves
+GoldFoundIncrease	suffix	#% increased Quantity of Gold Dropped by Slain Enemies	5 to 30	Gloves
+SkillSpeedIfConsumedFrenzyChargeRecently	suffix	#% increased Skill Speed if you've consumed a Frenzy Charge Recently	8 to 12	Gloves
+CullingStrikeOnCriticalHit	suffix	Critical Strikes have Culling Strike		Gloves
+LifeGainPerTarget	suffix	Gain # Life per Enemy Hit with Attacks	2 to 5	Gloves
+ApplyHauntedOnBlind	suffix	Inflict Haunted for # seconds on Blinding an enemy	6 to 6	Gloves
+PinConsumptionVsRareAndUnique	suffix	Pinned you inflict on Rare or Unique targets can be Consumed +# time before being removed	1 to 1	Gloves
+CurseAreaOfEffect	prefix	#% increased Area of Effect of Curses	4 to 20	Gloves,Jewel
+BlindEffect	prefix	#% increased Blind Effect	3 to 50	Gloves,Jewel
+AilmentEffect	prefix	#% increased Magnitude of Ailments you inflict	4 to 32	Gloves,Jewel
+ColdResistancePenetration	prefix	Damage Penetrates #% Cold Resistance	1 to 16	Gloves,Jewel
+FireResistancePenetration	prefix	Damage Penetrates #% Fire Resistance	1 to 16	Gloves,Jewel
+LightningResistancePenetration	prefix	Damage Penetrates #% Lightning Resistance	1 to 16	Gloves,Jewel
+ArmourBreak	suffix	Break #% increased Armour	1 to 100	Gloves,Jewel,One Hand Mace,One Hand Sword,Two Hand Mace,Two Hand Sword,Wand
+IncreasedAttackSpeed	suffix	#% increased Attack Speed	1 to 16	Gloves,Jewel,Quiver
+ColdDamage	prefix	Adds # to # Cold damage to Attacks	1 to 24; 2 to 37	Gloves,Quiver,Ring
+FireDamage	prefix	Adds # to # Fire damage to Attacks	1 to 29; 3 to 45	Gloves,Quiver,Ring
+LightningDamage	prefix	Adds # to # Lightning damage to Attacks	1 to 4; 4 to 71	Gloves,Quiver,Ring
+PhysicalDamage	prefix	Adds # to # Physical Damage to Attacks	1 to 19; 3 to 32	Gloves,Quiver,Ring
+MaximumPowerCharges	corrupted	+# to Maximum Power Charges	1 to 1	Helmet
+LocalIncreasedArmourAndMana	prefix	#% increased Armour / +# to maximum Mana	6 to 42; 6 to 39	Helmet
+LocalIncreasedArmourAndEnergyShieldAndMana	prefix	#% increased Armour and Energy Shield / +# to maximum Mana	6 to 42; 6 to 39	Helmet
+LocalIncreasedArmourAndEvasionAndMana	prefix	#% increased Armour and Evasion / +# to maximum Mana	6 to 42; 6 to 39	Helmet
+LocalIncreasedEvasionAndMana	prefix	#% increased Evasion Rating / +# to maximum Mana	6 to 42; 6 to 39	Helmet
+LocalIncreasedEvasionAndEnergyShieldAndMana	prefix	#% increased Evasion and Energy Shield / +# to maximum Mana	6 to 42; 6 to 39	Helmet
+GloryGeneration	suffix	#% increased Glory generation	10 to 85	Helmet
+LifeCostEfficiency	suffix	#% increased Life Cost Efficiency	8 to 12	Helmet
+LightRadiusAndAccuracy	suffix	#% increased Light Radius / +# to Accuracy Rating	5 to 15; 10 to 60	Helmet
+ArcaneSurgeEffect	suffix	#% increased effect of Arcane Surge on you	12 to 39	Helmet
+CurseDuration	suffix	Curse Skills have #% increased Skill Effect Duration	-30 to 50	Helmet
+MarkedEnemyTakesIncreasedDamage	suffix	Enemies you Mark take #% increased Damage	1 to 10	Helmet
+ShrinesBecomeVampireShrines	suffix	Shrine Buffs you gain become Vampiric Shrine Buffs		Helmet
+GloryOnWarcry	suffix	Skills generate # Glory when you Warcry	3 to 5	Helmet
+LifeRegenerationRate	suffix	#% increased Life Regeneration rate	3 to 25	Helmet,Jewel,Ring
+PresenceRadius	suffix	#% increased Presence Area of Effect	8 to 80	Helmet,Jewel,Sceptre
+ImmunityToBlind	corrupted	Cannot be Blinded		Jewel
+ImmuneToMaim	corrupted	Immune to Maim		Jewel
+YouCannotBeHindered	corrupted	You cannot be Hindered		Jewel
+IncreasedAccuracyPercent	prefix	#% increased Accuracy Rating	1 to 9	Jewel
+BowIncreasedAccuracyRating	prefix	#% increased Accuracy Rating with Bows	1 to 12	Jewel
+AreaOfEffect	prefix	#% increased Area of Effect	2 to 25	Jewel
+HybridAbyssModJewelAttackDamageArmour	prefix	#% increased Armour / #% increased Attack Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelSpellDamageArmour	prefix	#% increased Armour / #% increased Spell Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelThornsDamageArmour	prefix	#% increased Armour / #% increased Thorns damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelTotemDamageArmour	prefix	#% increased Armour / #% increased Totem Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelMinionDamageArmour	prefix	#% increased Armour / Minions deal #% increased Damage	5 to 10; 4 to 8	Jewel
+ShieldArmourIncrease	prefix	#% increased Armour, Evasion and Energy Shield from Equipped Shield	9 to 30	Jewel
+AttackDamage	prefix	#% increased Attack Damage	1 to 34	Jewel
+IncreasedBlockChance	prefix	#% increased Block chance	1 to 6	Jewel
+HybridAbyssModJewelChaosDamageWitherEffect	prefix	#% increased Chaos Damage / #% increased Withered Magnitude	4 to 8; 3 to 6	Jewel
+HybridAbyssModJewelColdDamageAndPen	prefix	#% increased Cold Damage / Damage Penetrates #% Cold Resistance	4 to 8; 4 to 7	Jewel
+CurseEffectivenessForJewel	prefix	#% increased Curse Magnitudes	1 to 4	Jewel
+DamageIfConsumedCorpse	prefix	#% increased Damage if you have Consumed a Corpse Recently	2 to 18	Jewel
+ShapeshiftDamageForJewel	prefix	#% increased Damage while Shapeshifted	1 to 15	Jewel
+CharmDamageWhileUsing	prefix	#% increased Damage while you have an active Charm	2 to 18	Jewel
+IncreasedBowDamageForJewel	prefix	#% increased Damage with Bows	1 to 12	Jewel
+CrossbowDamage	prefix	#% increased Damage with Crossbows	1 to 12	Jewel
+IncreasedDaggerDamageForJewel	prefix	#% increased Damage with Daggers	1 to 12	Jewel
+DamageVsRareOrUnique	prefix	#% increased Damage with Hits against Rare and Unique Enemies	2 to 18	Jewel
+IncreasedMaceDamageForJewel	prefix	#% increased Damage with Maces	1 to 12	Jewel
+PlantDamageForJewel	prefix	#% increased Damage with Plant Skills	1 to 15	Jewel
+IncreasedStaffDamageForJewel	prefix	#% increased Damage with Quarterstaves	1 to 12	Jewel
+SpearDamage	prefix	#% increased Damage with Spears	1 to 12	Jewel
+IncreasedSwordDamageForJewel	prefix	#% increased Damage with Swords	1 to 12	Jewel
+WarcryDamage	prefix	#% increased Damage with Warcries	2 to 75	Jewel
+MarkEffect	prefix	#% increased Effect of your Mark Skills	2 to 50	Jewel
+ElementalDamagePercent	prefix	#% increased Elemental Damage	1 to 12	Jewel
+HybridAbyssModJewelElementalDamageAilmentMagnitude	prefix	#% increased Elemental Damage / #% increased Magnitude of Ailments you inflict	4 to 8; 4 to 8	Jewel
+FocusEnergyShield	prefix	#% increased Energy Shield from Equipped Focus	16 to 48	Jewel
+HybridAbyssModJewelAttackDamageEvasion	prefix	#% increased Evasion Rating / #% increased Attack Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelSpellDamageEvasion	prefix	#% increased Evasion Rating / #% increased Spell Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelThornsDamageEvasion	prefix	#% increased Evasion Rating / #% increased Thorns damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelTotemDamageEvasion	prefix	#% increased Evasion Rating / #% increased Totem Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelMinionDamageEvasion	prefix	#% increased Evasion Rating / Minions deal #% increased Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelElementalExposureEffect	prefix	#% increased Exposure Effect	4 to 8	Jewel
+HybridAbyssModJewelFireDamageAndPen	prefix	#% increased Fire Damage / Damage Penetrates #% Fire Resistance	4 to 8; 4 to 7	Jewel
+HybridAbyssModRadiusJewelGlobalDefences	prefix	#% increased Global Armour, Evasion and Energy Shield	2 to 3	Jewel
+PhysicalDamagePercent	prefix	#% increased Global Physical Damage	1 to 12	Jewel
+HybridAbyssModJewelGlobalPhysicalDamageArmourBreak	prefix	#% increased Global Physical Damage / Break #% increased Armour	4 to 8; 4 to 8	Jewel
+HazardDamage	prefix	#% increased Hazard Damage	2 to 18	Jewel
+IgniteEffect	prefix	#% increased Ignite Magnitude	4 to 50	Jewel
+HybridAbyssModJewelLightningDamageAndPen	prefix	#% increased Lightning Damage / Damage Penetrates #% Lightning Resistance	4 to 8; 4 to 7	Jewel
+HybridAbyssModJewelAbyssalWastingEffect	prefix	#% increased Magnitude of Abyssal Wasting you inflict	10 to 20	Jewel
+BleedDotMultiplier	prefix	#% increased Magnitude of Bleeding you inflict	4 to 42	Jewel
+CriticalAilmentEffect	prefix	#% increased Magnitude of Damaging Ailments you inflict with Critical Hits	6 to 35	Jewel
+PoisonEffect	prefix	#% increased Magnitude of Poison you inflict	4 to 42	Jewel
+ShockEffect	prefix	#% increased Magnitude of Shock you inflict	5 to 15	Jewel
+MeleeDamage	prefix	#% increased Melee Damage	1 to 12	Jewel
+MeleeDamageIfProjectileHitRecently	prefix	#% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds	2 to 18	Jewel
+ParryDamage	prefix	#% increased Parry Damage	2 to 24	Jewel
+ProjectileDamage	prefix	#% increased Projectile Damage	1 to 40	Jewel
+ProjectileDamageIfMeleeHitRecently	prefix	#% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds	2 to 18	Jewel
+TotemDamageForJewel	prefix	#% increased Totem Damage	2 to 16	Jewel
+IncreasedTotemLife	prefix	#% increased Totem Life	2 to 18	Jewel
+TrapDamage	prefix	#% increased Trap Damage	1 to 12	Jewel
+HybridAbyssModJewelWarcryBuffEffectAndDamage	prefix	#% increased Warcry Buff Effect / #% increased Damage with Warcries	4 to 8; 5 to 10	Jewel
+HybridAbyssModJewelAttackDamageEnergyShield	prefix	#% increased maximum Energy Shield / #% increased Attack Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelSpellDamageEnergyShield	prefix	#% increased maximum Energy Shield / #% increased Spell Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelThornsDamageEnergyShield	prefix	#% increased maximum Energy Shield / #% increased Thorns damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelTotemDamageEnergyShield	prefix	#% increased maximum Energy Shield / #% increased Totem Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModJewelMinionDamageEnergyShield	prefix	#% increased maximum Energy Shield / Minions deal #% increased Damage	5 to 10; 4 to 8	Jewel
+HybridAbyssModRadiusJewelPercentMaximumLife	prefix	#% increased maximum Life	1 to 1	Jewel
+HybridAbyssModRadiusJewelPercentMaximumMana	prefix	#% increased maximum Mana	1 to 1	Jewel
+HybridAbyssModRadiusJewelDamageTakenFromManaBeforeLife	prefix	#% of Damage is taken from Mana before Life	1 to 1	Jewel
+HybridAbyssModRadiusJewelDamageTakenRecoupLife	prefix	#% of Damage taken Recouped as Life	1 to 1	Jewel
+HybridAbyssModRadiusJewelDamageTakenRecoupMana	prefix	#% of Damage taken Recouped as Mana	1 to 1	Jewel
+HybridAbyssModJewelAuraSkillEffectPresenceAreaOfEffect	prefix	Aura Skills have #% increased Magnitudes / #% increased Presence Area of Effect	2 to 4; 8 to 15	Jewel
+BannerArea	prefix	Banner Skills have #% increased Area of Effect	2 to 12	Jewel
+CompanionDamage	prefix	Companions deal #% increased Damage	2 to 18	Jewel
+CompanionLife	prefix	Companions have #% increased maximum Life	2 to 18	Jewel
+HybridAbyssModJewelCompanionLifeAndDamage	prefix	Companions have #% increased maximum Life / Companions deal #% increased Damage	5 to 10; 5 to 10	Jewel
+FragmentDamage	prefix	Fragment Skills deal #% increased Damage	2 to 15	Jewel
+HeraldDamage	prefix	Herald Skills deal #% increased Damage	2 to 24	Jewel
+MinionDamage	prefix	Minions deal #% increased Damage	1 to 31	Jewel
+MinionAreaOfEffect	prefix	Minions have #% increased Area of Effect	3 to 24	Jewel
+HybridAbyssModJewelMinionAreaAndLife	prefix	Minions have #% increased maximum Life	4 to 8	Jewel
+OfferingLife	prefix	Offerings have #% increased Maximum Life	2 to 24	Jewel
+DamageWithTriggeredSpells	prefix	Triggered Spells deal #% increased Spell Damage	2 to 16	Jewel
+JewelRadiusLargerRadiusTwo	prefix	Upgrades Radius to Large / #% reduced Effect of Small Passive Skills in Radius	25 to 25	Jewel
+JewelRadiusLargerRadius	prefix	Upgrades Radius to Medium		Jewel
+SurpassingChanceFissure	suffix	#% Surpassing Chance to create an additional Fissure	3 to 10	Jewel
+EnergyShieldDelay	suffix	#% faster start of Energy Shield Recharge	5 to 55	Jewel
+ArmourBreakDuration	suffix	#% increased Armour Break Duration	6 to 150	Jewel
+BleedDuration	suffix	#% increased Bleeding Duration	4 to 18	Jewel
+CharmChargesGained	suffix	#% increased Charm Charges gained	4 to 12	Jewel
+CharmDuration	suffix	#% increased Charm Effect Duration	1 to 12	Jewel
+IncreasedChillDuration	suffix	#% increased Chill Duration on Enemies	8 to 24	Jewel
+TrapCooldownRecovery	suffix	#% increased Cooldown Recovery Rate for throwing Traps	3 to 10	Jewel
+CrossbowReloadSpeed	suffix	#% increased Crossbow Reload speed	5 to 15	Jewel
+BaseCurseDuration	suffix	#% increased Curse Duration	2 to 99	Jewel
+HybridAbyssModJewelIncreasedDexterity	suffix	#% increased Dexterity	1 to 2	Jewel
+ElementalAilmentDuration	suffix	#% increased Duration of Ignite, Shock and Chill on Enemies	3 to 9	Jewel
+JewelRadiusNotableEffect	suffix	#% increased Effect of Notable Passive Skills in Radius	16 to 24	Jewel
+JewelRadiusSmallNodeEffect	suffix	#% increased Effect of Small Passive Skills in Radius	16 to 24	Jewel
+IncreasedAilmentThreshold	suffix	#% increased Elemental Ailment Threshold	2 to 18	Jewel
+IncreasedFlaskChargesGained	suffix	#% increased Flask Charges gained	3 to 9	Jewel
+FlaskDuration	suffix	#% increased Flask Effect Duration	1 to 9	Jewel
+QuarterstaffFreezeBuildup	suffix	#% increased Freeze Buildup with Quarterstaves	6 to 18	Jewel
+BannerValourGained	suffix	#% increased Glory generation for Banner Skills	8 to 21	Jewel
+HybridAbyssModJewelIncreasedIntelligence	suffix	#% increased Intelligence	1 to 2	Jewel
+KnockbackDistance	suffix	#% increased Knockback Distance	4 to 12	Jewel
+LifeFlaskChargePercentGeneration	suffix	#% increased Life Flask Charges gained	6 to 18	Jewel
+GlobalFlaskLifeRecovery	suffix	#% increased Life Recovery from Flasks	2 to 12	Jewel
+HybridAbyssModRadiusJewelManaCostEfficiency	suffix	#% increased Mana Cost Efficiency	2 to 3	Jewel
+ManaFlaskChargePercentGeneration	suffix	#% increased Mana Flask Charges gained	6 to 18	Jewel
+FlaskManaRecovery	suffix	#% increased Mana Recovery from Flasks	1 to 12	Jewel
+ParriedDebuffDuration	suffix	#% increased Parried Debuff Duration	6 to 15	Jewel
+PinBuildup	suffix	#% increased Pin Buildup	6 to 18	Jewel
+PoisonDuration	suffix	#% increased Poison Duration	4 to 18	Jewel
+SanddiskTravelDistance	suffix	#% increased Sand Disk Travel Distance	3 to 6	Jewel
+ShockDuration	suffix	#% increased Shock Duration	2 to 24	Jewel
+HybridAbyssModJewelIncreasedStrength	suffix	#% increased Strength	1 to 2	Jewel
+StunDamageIncrease	suffix	#% increased Stun Buildup	6 to 18	Jewel
+MaceStun	suffix	#% increased Stun Buildup with Maces	8 to 24	Jewel
+IncreasedStunThresholdIfNoRecentStun	suffix	#% increased Stun Threshold if you haven't been Stunned Recently	2 to 24	Jewel
+StunThresholdDuringParry	suffix	#% increased Stun Threshold while Parrying	8 to 24	Jewel
+WarcrySpeed	suffix	#% increased Warcry Speed	2 to 50	Jewel
+AilmentChance	suffix	#% increased chance to inflict Ailments	4 to 12	Jewel
+LifeRecoupForJewel	suffix	#% of Damage taken Recouped as Life	1 to 3	Jewel
+AilmentThresholdfromEnergyShield	suffix	Add #% of maximum Energy Shield to your Ailment Threshold	1 to 12	Jewel
+StunThresholdfromEnergyShield	suffix	Add #% of maximum Energy Shield to your Stun Threshold	1 to 12	Jewel
+BannerDuration	suffix	Banner Skills have #% increased Duration	3 to 24	Jewel
+HybridAbyssModRadiusJewelCharmChargesPerSecond	suffix	Charms gain # charges per Second	0.1 to 0.1	Jewel
+FasterAilmentDamageForJewel	suffix	Damaging Ailments deal damage #% faster	2 to 6	Jewel
+DebuffTimePassed	suffix	Debuffs on you expire #% faster	3 to 89	Jewel
+GainRageWhenHit	suffix	Gain # Rage when Hit by an Enemy	1 to 10	Jewel
+HazardRearmChance	suffix	Hazards have #% Surpassing Chance to Rearm	3 to 6	Jewel
+HybridAbyssModRadiusJewelReducedCriticalHitChanceAgainstYou	suffix	Hits have #% reduced Critical Hit Chance against you	3 to 5	Jewel
+HybridAbyssModRadiusJewelLifeFlaskChargesPerSecond	suffix	Life Flasks gain # charges per Second	0.1 to 0.1	Jewel
+HybridAbyssModRadiusJewelManaFlaskChargesPerSecond	suffix	Mana Flasks gain # charges per Second	0.1 to 0.1	Jewel
+MarkDuration	suffix	Mark Skills have #% increased Skill Effect Duration	3 to 100	Jewel
+MarkCastSpeed	suffix	Mark Skills have #% increased Use Speed	2 to 25	Jewel
+EnergyGeneration	suffix	Meta Skills gain #% increased Energy	2 to 8	Jewel
+MinionPhysicalDamageReduction	suffix	Minions have #% additional Physical Damage Reduction	1 to 12	Jewel
+MinionAttackSpeedAndCastSpeed	suffix	Minions have #% increased Attack and Cast Speed	1 to 10	Jewel
+MinionCriticalStrikeMultiplier	suffix	Minions have #% increased Critical Damage Bonus	6 to 35	Jewel
+MinionCriticalStrikeChanceIncrease	suffix	Minions have #% increased Critical Hit Chance	5 to 52	Jewel
+MinionChaosResistance	suffix	Minions have +#% to Chaos Resistance	1 to 12	Jewel
+MinionElementalResistance	suffix	Minions have +#% to all Elemental Resistances	1 to 25	Jewel
+OfferingDuration	suffix	Offering Skills have #% increased Duration	6 to 55	Jewel
+ForkingProjectiles	suffix	Projectiles have #% chance for an additional Projectile when Forking	5 to 100	Jewel
+MaximumLifeOnKillPercent	suffix	Recover #% of maximum Life on Kill	1 to 3	Jewel
+HybridAbyssModRadiusJewelRegeneratePercentLifePerSecond	suffix	Regenerate #% of maximum Life per second	0.1 to 0.15	Jewel
+SanddiskArea	suffix	Sand Disks have #% increased Area of Effect	3 to 6	Jewel
+MaximumRage	suffix	+# to Maximum Rage	1 to 18	Jewel,One Hand Mace,One Hand Sword,Talisman,Two Hand Mace,Two Hand Sword
+ExertedAttackDamage	prefix	Empowered Attacks deal #% increased Damage	2 to 99	Jewel,One Hand Mace,Talisman,Two Hand Mace
+SummonTotemCastSpeed	suffix	#% increased Totem Placement speed	2 to 49	Jewel,One Hand Mace,Talisman,Two Hand Mace
+WarcryCooldownSpeed	suffix	#% increased Warcry Cooldown Recovery Rate	4 to 50	Jewel,One Hand Mace,Talisman,Two Hand Mace
+DamagevsArmourBrokenEnemies	prefix	#% increased Damage against Enemies with Fully Broken Armour	3 to 99	Jewel,One Hand Mace,Two Hand Mace
+DamagingAilmentDuration	suffix	#% increased Duration of Damaging Ailments on Enemies	4 to 30	Jewel,One Hand Sword,Two Hand Sword
+ProjectileSpeed	prefix	#% increased Projectile Speed	2 to 40	Jewel,Quiver
+IncreasedChaosDamage	prefix	#% increased Chaos Damage	1 to 40	Jewel,Ring
+ColdDamagePercentage	prefix	#% increased Cold Damage	1 to 40	Jewel,Ring
+FireDamagePercentage	prefix	#% increased Fire Damage	1 to 40	Jewel,Ring
+LightningDamagePercentage	prefix	#% increased Lightning Damage	1 to 40	Jewel,Ring
+LifeLeechAmount	suffix	#% increased amount of Life Leeched	2 to 20	Jewel,Ring
+ManaLeechAmount	suffix	#% increased amount of Mana Leeched	1 to 20	Jewel,Ring
+MinionLife	suffix	Minions have #% increased maximum Life	1 to 50	Jewel,Sceptre
+IgniteChanceIncrease	suffix	#% increased Flammability Magnitude	2 to 100	Jewel,Staff,Wand
+FreezeDamageIncrease	suffix	#% increased Freeze Buildup	6 to 80	Jewel,Staff,Wand
+WitheredEffect	suffix	#% increased Withered Magnitude	3 to 37	Jewel,Staff,Wand
+ShockChanceIncrease	suffix	#% increased chance to Shock	2 to 100	Jewel,Staff,Wand
+RageOnHit	suffix	Gain # Rage on Melee Hit	1 to 6	Jewel,Talisman
+ImpaleSurpassingChanceExtraction	prefix	#% Surpassing chance to extract an additional Impale	3 to 50	Jewel,TrapTool
+AdditionalMaximumImpale	suffix	You can apply +# Maximum Impales on targets	1 to 5	Jewel,TrapTool
+FlaskExtraLifeCostsMana	prefix	#% increased Life Recovered / Removes #% of Life Recovered from Mana when used	61 to 100; 15 to 15	LifeFlask
+FlaskIncreasedRecoveryOnLowLife	prefix	#% more Recovery if used while on Low Life	51 to 100	LifeFlask
+FlaskHealsMinions	prefix	Grants #% of Life Recovery to Minions	51 to 80	LifeFlask
+FlaskIncreasedRecoveryAmount	prefix	#% increased Amount Recovered	41 to 80	LifeFlask,ManaFlask
+FlaskIncreasedRecoverySpeed	prefix	#% increased Recovery rate	41 to 70	LifeFlask,ManaFlask
+FlaskPartialInstantRecovery	prefix	#% of Recovery applied Instantly	20 to 30	LifeFlask,ManaFlask
+FlaskFullInstantRecovery	prefix	Instant Recovery / #% reduced Amount Recovered	50 to 50	LifeFlask,ManaFlask
+FlaskChanceRechargeOnKill	suffix	#% Chance to gain a charge when you kill an enemy	21 to 35	LifeFlask,ManaFlask,UtilityFlask
+FlaskIncreasedChargesAdded	suffix	#% increased Charges gained	23 to 70	LifeFlask,ManaFlask,UtilityFlask
+FlaskIncreasedMaxCharges	suffix	#% increased maximum Charges	23 to 70	LifeFlask,ManaFlask,UtilityFlask
+FlaskChargesUsed	suffix	#% reduced Charges per use	15 to 32	LifeFlask,ManaFlask,UtilityFlask
+FlaskGainChargePerMinute	suffix	Gains # Charges per Second	0.15 to 0.25	LifeFlask,ManaFlask,UtilityFlask
+FlaskExtraManaCostsLife	prefix	#% increased Mana Recovered / Removes #% of Mana Recovered from Life when used	61 to 100; 15 to 15	ManaFlask
+FlaskIncreasedRecoveryOnLowMana	prefix	#% more Recovery if used while on Low Mana	51 to 100	ManaFlask
+MapMonsterDamageIncrease	prefix	#% increased Monster Damage / #% more Waystones found in Area / #% more Magic and Rare Monsters / Rare Monsters have 25% more chance of Monster Modifiers	5 to 24; 20 to 20; 25 to 25	Map
+MapMonsterLifeIncrease	prefix	#% more Monster Life / #% more Waystones found in Area / #% more Magic and Rare Monsters / Rare Monsters have 23% more chance of Monster Modifiers	10 to 30; 15 to 15; 23 to 23	Map
+MapAbyssCracksAllMagicMonsterChance	prefix	Abyss Cracks have #% chance to spawn all Monsters as at least Magic / Abyss Pits have #% chance to spawn all Monsters as at least Magic	40 to 60; 50 to 80	Map
+MapAbyssGuaranteeRewards	prefix	Abyss Pits in Area always have Rewards		Map
+MapAbyssalAbyssMonsterExperience	prefix	Abyssal Monsters grant #% increased Experience	50 to 100	Map
+MapAbyssDifficultyRewardIncreasePerPit	prefix	Abyssal Monsters have increased Difficulty and Reward for each closed Pit		Map
+MapAbyssAlwaysContainsBoss	prefix	Abysses lead to an Abyssal Boss		Map
+MapAbyssCracksAlwaysLeadToDepths	prefix	Abysses lead to an Abyssal Depths		Map
+MapAbyssalIncreasedAbyssMonsters	prefix	Abysses spawn #% increased Monsters	50 to 100	Map
+MapAbyssalAdditionalPits	prefix	Area contains # additional Abysses	2 to 3	Map
+MapAbyssalOverrun	prefix	Area contains # additional Abysses / Area is overrun by the Abyssal / # additional Rare Monsters are spawned from Abysses	14 to 18; 3 to 3	Map
+MapAbyssContainsHarvester	prefix	Area contains an additional Incubator Queen		Map
+MapMonstersElementalPenetration	prefix	Monster Damage Penetrates #% Elemental Resistances / #% more Waystones found in Area / #% more Rarity of Items found in this Area	6 to 16; 20 to 20; 16 to 16	Map
+MapMonsterArmourBreak	prefix	Monsters Break Armour equal to #% of Physical Damage dealt / #% more Waystones found in Area / #% more Magic and Rare Monsters / Rare Monsters have 19% more chance of Monster Modifiers	15 to 45; 10 to 10; 19 to 19	Map
+MapMonsterDamageAsChaos	prefix	Monsters deal #% of Damage as Extra Chaos / #% more Waystones found in Area / #% more Rarity of Items found in this Area	5 to 24; 15 to 15; 15 to 15	Map
+MapMonsterDamageAsCold	prefix	Monsters deal #% of Damage as Extra Cold / #% more Waystones found in Area / #% more Rarity of Items found in this Area	5 to 24; 15 to 15; 14 to 14	Map
+MapMonsterDamageAsFire	prefix	Monsters deal #% of Damage as Extra Fire / #% more Waystones found in Area / Monsters have #% more Effectiveness	5 to 24; 15 to 15; 16 to 16	Map
+MapMonsterDamageAsLightning	prefix	Monsters deal #% of Damage as Extra Lightning / #% more Waystones found in Area / #% more Pack size	5 to 24; 15 to 15; 8 to 8	Map
+MapMonsterPoisoning	prefix	Monsters have #% chance to Poison on Hit / #% more Waystones found in Area / #% more Pack size	13 to 40; 10 to 10; 7 to 7	Map
+MapMonsterBleeding	prefix	Monsters have #% chance to inflict Bleeding on Hit / #% more Waystones found in Area / Monsters have #% more Effectiveness	5 to 25; 10 to 10; 13 to 13	Map
+MapMonsterAccuracy	prefix	Monsters have #% increased Accuracy Rating / #% more Waystones found in Area / #% more Pack size	10 to 50; 10 to 10; 7 to 7	Map
+MapMonsterSpeedIncrease	prefix	Monsters have #% increased Attack, Cast and Movement Speed / #% more Waystones found in Area / #% more Pack size	10 to 15; 25 to 25; 9 to 9	Map
+MapMonsterCritIncrease	prefix	Monsters have #% increased Critical Hit Chance / Monsters have +#% Critical Damage Bonus / #% more Waystones found in Area / #% more Pack size	80 to 300; 11 to 30; 15 to 15; 9 to 9	Map
+MapMonsterStunBuildup	prefix	Monsters have #% increased Stun Buildup / #% more Waystones found in Area / Monsters have #% more Effectiveness	50 to 110; 15 to 15; 13 to 13	Map
+MapAbyssRareMonstersAbyssalModifier	prefix	Natural Rare Monsters in Area have # extra Abyssal Modifier	1 to 1	Map
+MapMonstersCurseEffectOnSelf	suffix	#% less effect of Curses on Monsters / #% more Waystones found in Area / #% more Rarity of Items found in this Area	20 to 50; 10 to 10; 10 to 10	Map
+MapMonsterElementalResistances	suffix	+#% Monster Elemental Resistances / #% more Waystones found in Area / #% more Rarity of Items found in this Area	20 to 40; 10 to 10; 14 to 14	Map
+MapPlayerMaximumResists	suffix	-#% maximum Player Resistances / #% more Waystones found in Area / #% more Pack size	3 to 10; 25 to 25; 10 to 10	Map
+MapSpreadChilledGround	suffix	Area has patches of Chilled Ground / #% more Waystones found in Area / #% more Rarity of Items found in this Area	15 to 15; 12 to 12	Map
+MapSpreadBurningGround	suffix	Area has patches of Ignited Ground / #% more Waystones found in Area / Monsters have #% more Effectiveness	15 to 15; 15 to 15	Map
+MapSpreadManaSiphonGround	suffix	Area has patches of Mana Siphoning Ground		Map
+MapSpreadShockedGround	suffix	Area has patches of Shocked Ground / #% more Waystones found in Area / #% more Pack size	15 to 15; 7 to 7	Map
+MapMonsterElementAilmentChance	suffix	Monster have #% increased Elemental Ailment Application / #% more Waystones found in Area / #% more Rarity of Items found in this Area	60 to 130; 15 to 15; 11 to 11	Map
+MapMonsterStunAilmentThreshold	suffix	Monsters have #% increased Stun Threshold / Monsters have #% increased Ailment Threshold / #% more Waystones found in Area / Monsters have #% more Effectiveness	30 to 79; 30 to 79; 10 to 10; 13 to 13	Map
+MapUberModVines	suffix	Monsters inflict # Grasping Vine on Hit	1 to 1	Map
+MapMonstersBaseSelfCriticalMultiplier	suffix	Monsters take #% reduced Extra Damage from Critical Hits / #% more Waystones found in Area / #% more Magic and Rare Monsters / Rare Monsters have 18% more chance of Monster Modifiers	15 to 30; 10 to 10; 18 to 18	Map
+MapAbyssRareMonstersSoulEater	suffix	Natural Rare Monsters in Area Eat the Souls of slain Monsters in their Presence / Players steal the Eaten Souls of Slain Rare Monsters in Area		Map
+MapAbyssDamageCycle	suffix	Players and their Minions deal no damage for 3 out of every 10 seconds		Map
+MapUberModMarkedForDeath	suffix	Players are Marked for Death for # seconds / after killing a Rare or Unique monster	10 to 10	Map
+MapPlayerFlaskChargeGain	suffix	Players gain #% reduced Flask Charges / #% more Waystones found in Area / #% more Pack size	20 to 35; 15 to 15; 7 to 7	Map
+MapPlayerCooldownRecovery	suffix	Players have #% less Cooldown Recovery Rate / #% more Waystones found in Area / #% more Rarity of Items found in this Area	15 to 30; 15 to 15; 12 to 12	Map
+MapUberModActionSpeed	suffix	Players have #% less Movement and Skill Speed for each time they've used a Skill Recently	3 to 3	Map
+MapPlayerRecoveryRate	suffix	Players have #% less Recovery Rate of Life and Energy Shield / #% more Waystones found in Area / #% more Rarity of Items found in this Area	20 to 40; 20 to 20; 15 to 15	Map
+MeleeSplash	suffix	Strikes deal Splash Damage		One Hand Mace,One Hand Sword,Spear,Talisman,Two Hand Mace,Two Hand Sword,Warstaff
+GloryOnKill	suffix	Generate # Glory when you kill an enemy	1 to 2	One Hand Mace,One Hand Sword,Talisman,Two Hand Mace,Two Hand Sword
+IncreasedDamageWhileTotemActive	prefix	#% increased Damage while you have a Totem	41 to 99	One Hand Mace,Talisman,Two Hand Mace
+AdditionalMeleeTotem	prefix	+# to maximum number of Summoned Totems which use Melee Attacks	1 to 1	One Hand Mace,Talisman,Two Hand Mace
+AdditionalEnduranceChargeChance	suffix	#% chance when you gain an Endurance Charge to gain an additional Endurance Charge	30 to 50	One Hand Mace,Talisman,Two Hand Mace
+AdditionalFissureChance	suffix	Skills which create Fissures have a #% chance to create an additional Fissure	15 to 60	One Hand Mace,Talisman,Two Hand Mace
+GrantsSpendEnduranceChargeToTriggerCraterOnSlamLanding	suffix	Spend an Endurance Charge if able when you Slam to Trigger Crater		One Hand Mace,Talisman,Two Hand Mace
+WarcriesExertAnAdditionalAttack	suffix	Warcries Empower an additional Attack		One Hand Mace,Talisman,Two Hand Mace
+GrantsTriggerSkitteringStoneOnSlam	suffix	Trigger Skittering Stone on Slam		One Hand Mace,Talisman,Two Hand Mace,Warstaff
+LocalIncreasedPhysicalDamageAttackSpeedHybrid	prefix	#% increased Physical Damage / #% reduced Attack Speed	110 to 154; 15 to 15	One Hand Mace,Two Hand Mace
+MaceSkillSlamAftershockChance	suffix	#% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock	14 to 27	One Hand Mace,Two Hand Mace
+AftershockChance	suffix	#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock	11 to 30	One Hand Mace,Two Hand Mace
+ArmourPenetration	suffix	Break Armour equal to #% of Physical Damage dealt	2 to 7	One Hand Mace,Two Hand Mace
+LocalSlamsInflictImpales	suffix	Impales # times on Hit with Slam Skills	1 to 2	One Hand Mace,Two Hand Mace
+GrantsTriggerFleshChunksOnKill	suffix	Trigger Flesh Chunks on kill		One Hand Sword,Talisman,Two Hand Sword
+AttackDamageWhileSurrounded	prefix	#% increased Attack Damage while Surrounded	60 to 99	One Hand Sword,Two Hand Sword
+DamageIfSkillUsedFromReadyStanceRecently	prefix	#% increased Damage if you have used a skill from Ready Stance Recently	60 to 99	One Hand Sword,Two Hand Sword
+DamageWhileAtLeast5BuriedBladesInPresence	prefix	#% increased Damage while at least 5 Buried Blades are in your Presence	60 to 99	One Hand Sword,Two Hand Sword
+ChannelledSkillDamage	prefix	Channelling Skills deal #% increased Damage	60 to 99	One Hand Sword,Two Hand Sword
+ReadiedAttackAreaOfEffect	prefix	Skills used while Readied have #% increased Area of Effect	7 to 20	One Hand Sword,Two Hand Sword
+ChannelledSkillManaCostEfficiency	suffix	#% increased Mana Cost Efficiency of Channelling Skills	7 to 20	One Hand Sword,Two Hand Sword
+SurroundedAreaOfEffect	suffix	#% increased Surrounded Area of Effect	10 to 25	One Hand Sword,Two Hand Sword
+ReadyStanceMovementPenalty	suffix	#% reduced Movement Speed Penalty while Readied	14 to 30	One Hand Sword,Two Hand Sword
+BuriedBladeLimit	suffix	+# to Buried Blade Limit	1 to 4	One Hand Sword,Two Hand Sword
+ReadiedSkillEchoChance	suffix	Sword Skills used from Ready Stance have #% chance to be Echoed	12 to 20	One Hand Sword,Two Hand Sword
+DamageWithBowSkills	prefix	#% increased Damage with Bow Skills	11 to 45	Quiver
+IncreasesToProjectileDamageApplyToBowDamage	prefix	Increases and Reductions to Projectile Speed also apply to Damage with Bows		Quiver
+AttackCriticalStrikeMultiplier	suffix	#% increased Critical Damage Bonus for Attack Damage	6 to 39	Quiver
+AttackCriticalStrikeChance	suffix	#% increased Critical Hit Chance for Attacks	4 to 38	Quiver
+AllDamage	prefix	#% increased Damage	5 to 30	Quiver,Ring
+FreezeBuildupIfConsumedPowerChargeRecently	prefix	#% increased Freeze Buildup if you've consumed an Power Charge Recently	20 to 30	Ring
+IgniteMagnitudeIfConsumedEnduranceChargeRecently	prefix	#% increased Magnitude of Ignite if you've consumed an Endurance Charge Recently	20 to 30	Ring
+ShockMagnitudeIfConsumedFrenzyChargeRecently	prefix	#% increased Magnitude of Shock if you've consumed a Frenzy Charge Recently	20 to 30	Ring
+EvasionRating	prefix	+# to Evasion Rating	8 to 233	Ring
+ReservationEfficiency	suffix	#% increased Reservation Efficiency of Skills	5 to 10	Ring
+SkillSpeedWhileInYourStorms	suffix	#% increased Skill Speed while in Storm Skills you use yourself	10 to 12	Ring
+GlobalIncreaseWindSkillGemLevel	suffix	+# to Level of all Wind Skill Gems	1 to 1	Ring
+ArmourBreakOnStun	suffix	Break #% of Armour on Heavy Stunning an Enemy	10 to 25	Ring
+EnemyElementalResistanceInStorms	suffix	Enemies in your Storms have -#% to all Elemental Resistances	15 to 25	Ring
+LightRadiusAndManaRegeneration	suffix	#% increased Light Radius / #% increased Mana Regeneration Rate	5 to 15; 8 to 22	Ring,Sceptre,Staff,Wand
+LocalIncreasedSpiritPercent	prefix	#% increased Spirit	15 to 65	Sceptre
+LocalIncreasedSpiritAndMana	prefix	#% increased Spirit / +# to maximum Mana	10 to 38; 17 to 45	Sceptre
+GlobalIncreaseMinionSpellSkillGemLevelWeapon	prefix	+# to Level of all Minion Skills	1 to 5	Sceptre
+AlliesInPresenceAddedColdDamage	prefix	Allies in your Presence deal # to # added Attack Cold Damage	1 to 24; 3 to 37	Sceptre
+AlliesInPresenceAddedFireDamage	prefix	Allies in your Presence deal # to # added Attack Fire Damage	1 to 29; 3 to 45	Sceptre
+AlliesInPresenceAddedLightningDamage	prefix	Allies in your Presence deal # to # added Attack Lightning Damage	1 to 4; 5 to 71	Sceptre
+AlliesInPresenceAddedPhysicalDamage	prefix	Allies in your Presence deal # to # added Attack Physical Damage	1 to 19; 3 to 32	Sceptre
+AlliesInPresenceAllDamage	prefix	Allies in your Presence deal #% increased Damage	20 to 119	Sceptre
+AlliesInPresenceLifeRegeneration	suffix	Allies in your Presence Regenerate # Life per second	1 to 33	Sceptre
+AlliesInPresenceIncreasedAttackSpeed	suffix	Allies in your Presence have #% increased Attack Speed	5 to 16	Sceptre
+AlliesInPresenceIncreasedCastSpeed	suffix	Allies in your Presence have #% increased Cast Speed	5 to 20	Sceptre
+AlliesInPresenceCriticalStrikeMultiplier	suffix	Allies in your Presence have #% increased Critical Damage Bonus	10 to 39	Sceptre
+AlliesInPresenceCriticalStrikeChance	suffix	Allies in your Presence have #% increased Critical Hit Chance	10 to 38	Sceptre
+AlliesInPresenceAllResistances	suffix	Allies in your Presence have +#% to all Elemental Resistances	3 to 18	Sceptre
+MeleeDamageIfProjectileAttackHitRecently	prefix	#% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds	60 to 79	Spear
+LocalPhysicalDamageInflictsCorruptedBlood	suffix	Inflicts Corrupted Blood equal to #% of Physical Hit Damage	25 to 35	Spear
+GrantsSpendPowerChargeToTriggerMoonbeamOnHit	suffix	Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams		Spear,Talisman,Warstaff
+SpellDamagePer100Life	prefix	#% increased Spell Damage per 100 Maximum Life	4 to 5	Staff
+SpellDamagePer100Mana	prefix	#% increased Spell Damage per 100 maximum Mana	4 to 5	Staff
+StaffMoreSpellDamage	prefix	#% more Spell Damage	32 to 99	Staff
+StaffMoreSpellDamageManaHybrid	prefix	#% more Spell Damage / +# to maximum Mana	11 to 40; 34 to 90	Staff
+DamageGainedAsChaos	prefix	Gain #% of Damage as Extra Chaos Damage	13 to 60	Staff
+ArchonDuration	suffix	#% increased Archon Buff duration	25 to 50	Staff
+CastSpeedOnLowLife	suffix	#% increased Cast Speed when on Low Life	30 to 40	Staff
+MaximumPuppeteerStacks	suffix	+# maximum stacks of Puppet Master	3 to 4	Staff
+AdditionalBlock	suffix	+#% to Block chance	10 to 25	Staff
+ArchonDelayRecovery	suffix	Archon recovery period expires #% faster	25 to 35	Staff
+AdditionalPowerChargeChance	suffix	#% chance when you gain a Power Charge to gain an additional Power Charge	30 to 50	Staff,Talisman,Wand,Warstaff
+AbyssStaffMoreSpellDamageForSpellsCostingLife	prefix	#% more Spell Damage with Spells that cost Life	43 to 81	Staff,Wand
+DamageGainedAsCold	prefix	Gain #% of Damage as Extra Cold Damage	13 to 60	Staff,Wand
+DamageGainedAsFire	prefix	Gain #% of Damage as Extra Fire Damage	13 to 60	Staff,Wand
+DamageGainedAsLightning	prefix	Gain #% of Damage as Extra Lightning Damage	13 to 60	Staff,Wand
+IncreasedDecay	suffix	#% increased Decay inflicted	31 to 57	Staff,Wand
+GlobalIncreaseChaosSpellSkillGemLevel	suffix	+# to Level of all Chaos Spell Skills	1 to 3	Staff,Wand
+GlobalIncreaseChaosSpellSkillGemLevelWeapon	suffix	+# to Level of all Chaos Spell Skills	1 to 7	Staff,Wand
+GlobalIncreaseColdSpellSkillGemLevel	suffix	+# to Level of all Cold Spell Skills	1 to 3	Staff,Wand
+GlobalIncreaseColdSpellSkillGemLevelWeapon	suffix	+# to Level of all Cold Spell Skills	1 to 7	Staff,Wand
+GlobalIncreaseFireSpellSkillGemLevel	suffix	+# to Level of all Fire Spell Skills	1 to 3	Staff,Wand
+GlobalIncreaseFireSpellSkillGemLevelWeapon	suffix	+# to Level of all Fire Spell Skills	1 to 7	Staff,Wand
+GlobalIncreaseLightningSpellSkillGemLevel	suffix	+# to Level of all Lightning Spell Skills	1 to 3	Staff,Wand
+GlobalIncreaseLightningSpellSkillGemLevelWeapon	suffix	+# to Level of all Lightning Spell Skills	1 to 7	Staff,Wand
+GlobalIncreasePhysicalSpellSkillGemLevel	suffix	+# to Level of all Physical Spell Skills	1 to 3	Staff,Wand
+GlobalIncreasePhysicalSpellSkillGemLevelWeapon	suffix	+# to Level of all Physical Spell Skills	1 to 7	Staff,Wand
+GlobalIncreaseSpellSkillGemLevelWeapon	suffix	+# to Level of all Spell Skills	1 to 6	Staff,Wand
+MaximumElementalInfusion	suffix	+# to maximum number of Elemental Infusions	1 to 2	Staff,Wand
+PhysicalSpellsInflictBleed	suffix	Physical Spell Hits inflict Bleeding		Staff,Wand
+GrantsTriggerAcceleratedGrowthOnDrench	suffix	Trigger Accelerated Growth when you Drench an enemy		Staff,Wand
+GrantsTriggerElementalDischargeOnConsumeIgnite	suffix	Trigger Elemental Discharge when you Consume Ignite		Staff,Wand
+CriticalHitChanceAgainstMarkedEnemies	suffix	#% increased Critical Hit Chance against Marked Enemies	30 to 55	Talisman
+DruidShapeshiftEffect	suffix	#% increased bonuses gained from Shapeshifting forms	10 to 30	Talisman
+TalismanAllFormsLunarBlessing	suffix	Lunar Blessing remains active in Bear and Wyvern Forms		Talisman
+TalismanAllFormsWalkingCalamity	suffix	Walking Calamity remains active in Werewolf and Wyvern Forms		Talisman
+GlobalIncreaseMeleeSkillGemLevelWeapon	suffix	+# to Level of all Melee Skills	2 to 5	Talisman,Two Hand Axe,Two Hand Mace,Two Hand Sword,Warstaff
+ReducedExtraDamageFromCrits	suffix	Hits against you have #% reduced Critical Damage Bonus	21 to 54	Targe
+MapExperienceGainIncrease	prefix	#% increased Experience gain in Map	12 to 18	TowerAugmentation
+MapDroppedGoldIncrease	prefix	#% increased Gold found in Map	25 to 35	TowerAugmentation
+MapPackSizeIncrease	prefix	#% increased Pack Size in Map	5 to 7	TowerAugmentation
+MapDroppedItemRarityIncrease	prefix	#% increased Rarity of Items found in Map	8 to 12	TowerAugmentation
+MapAdditionalAzmeriWisp	prefix	Map contains # additional Azmeri Spirit	1 to 1	TowerAugmentation
+MapRareChestCount	prefix	Map contains # additional Rare Chests	2 to 3	TowerAugmentation
+MapAdditionalEssence	prefix	Map contains an additional Essence		TowerAugmentation
+MapAdditionalStoneCircle	prefix	Map contains an additional Summoning Circle		TowerAugmentation
+MapMagicPackIncrease	prefix	Map has #% increased Magic Monsters	30 to 40	TowerAugmentation
+MapMonsterRarityIncrease	prefix	Map has #% increased Monster Rarity	15 to 20	TowerAugmentation
+MapRarePackIncrease	prefix	Map has #% increased number of Rare Monsters	25 to 35	TowerAugmentation
+MapAdditionalExile	prefix	Map is inhabited by # additional Rogue Exile	1 to 1	TowerAugmentation
+MapMonsterEffectiveness	prefix	Monsters have #% increased Effectiveness	10 to 15	TowerAugmentation
+AbyssRareMonsterIncrease	suffix	# additional Rare Monsters are spawned from Abysses in Map	2 to 3	TowerAugmentation
+IncursionExtraPacks	suffix	# extra pack of Monsters around Vaal Beacons in Map	1 to 1	TowerAugmentation
+IncursionExtraPacksChance	suffix	#% chance for an extra packs of Monsters around Vaal Beacons in Map	30 to 60	TowerAugmentation
+IncursionBossChance	suffix	#% chance to add a Vaal Beacon Unique Monster to the Map	10 to 25	TowerAugmentation
+IncursionTokenChance	suffix	#% chance to gain an additional Crystal from Vaal Beacons in Map	5 to 10	TowerAugmentation
+BreachRareMonsterPotency	suffix	#% increased Effectiveness of Rare Breach Monsters in Map	5 to 20	TowerAugmentation
+ExpeditionExplosionRadius	suffix	#% increased Expedition Explosive Area of Effect in Map	5 to 10	TowerAugmentation
+ExpeditionIncreasedMonsterRarity	suffix	#% increased Expedition Monster Rarity in Map	15 to 25	TowerAugmentation
+IncursionPackSize	suffix	#% increased Pack Size for Monsters around Vaal Beacons in Map	10 to 30	TowerAugmentation
+ExpeditionLogbookIncrease	suffix	#% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map	15 to 25	TowerAugmentation
+BreachHivebloodQuantity	suffix	#% increased Quantity of Hiveblood found in Map	30 to 60	TowerAugmentation
+MapBossQuantity	suffix	#% increased Quantity of Items dropped by Map Bosses	13 to 20	TowerAugmentation
+MapBossWaystoneChance	suffix	#% increased Quantity of Waystones dropped by Map Bosses	18 to 30	TowerAugmentation
+MapDroppedMapsIncrease	suffix	#% increased Quantity of Waystones found in Map	30 to 40	TowerAugmentation
+BreachWombgiftQuantity	suffix	#% increased Quantity of Wombgifts found in Map	30 to 60	TowerAugmentation
+MapBossRarity	suffix	#% increased Rarity of Items dropped by Map Bosses	35 to 60	TowerAugmentation
+DeliriumMonsterSplinterIncrease	suffix	#% increased Stack size of Simulacrum Splinters found in Map	15 to 30	TowerAugmentation
+IncursionRareChestChance	suffix	#% increased chance Vaal Beacon Chests are Rare in Map	30 to 60	TowerAugmentation
+IncursionSecondaryEncounters	suffix	#% increased chance Vaal Beacons summon additional Monsters in Map	25 to 50	TowerAugmentation
+AbyssExtraModifiers	suffix	#% increased chance for Abyssal monsters in Map to have Abyssal Modifiers	20 to 30	TowerAugmentation
+AbyssExtraTickets	suffix	#% increased chance for Desecrated Currency from Abysses in Map	20 to 30	TowerAugmentation
+AbyssIncreasedRewards	suffix	Abyss Pits in Map are twice as likely to have Rewards		TowerAugmentation
+AbyssEffectivenessPerChasm	suffix	Abyssal Monsters have #% increased Effectiveness for each closed Pit, up to 100%	8 to 12	TowerAugmentation
+AbyssDepthsChance	suffix	Abysses in Map have #% increased chance to lead to an Abyssal Depths	10 to 20	TowerAugmentation
+AbyssMonsterIncrease	suffix	Abysses in Map spawn #% increased Monsters	20 to 30	TowerAugmentation
+BreachMonsterQuantity	suffix	Breaches in Map have #% increased Pack Size	5 to 15	TowerAugmentation
+RitualDeferCostIncrease	suffix	Deferring Favours at Ritual Altars in Map costs #% reduced Tribute	20 to 30	TowerAugmentation
+DeliriumBossChance	suffix	Delirium Encounters in Map are #% more likely to spawn Unique Bosses	15 to 30	TowerAugmentation
+DeliriumDifficultyIncrease	suffix	Delirium Fog in Map applies #% increased Deliriousness to Players	15 to 30	TowerAugmentation
+DeliriumFogPersistence	suffix	Delirium Fog in Map dissipates #% slower	20 to 30	TowerAugmentation
+DeliriumFogDissipationDelayNew	suffix	Delirium Fog in Map lasts # additional seconds before dissipating	6 to 12	TowerAugmentation
+DeliriumDoodadsIncrease	suffix	Delirium Fog in Map spawns #% increased Fracturing Mirrors	15 to 30	TowerAugmentation
+DeliriumAdditionalShardsChance	suffix	Delirium Fog in Map spawns #% increased Mirror Shards	12 to 26	TowerAugmentation
+DeliriumPackSizeIncrease	suffix	Delirium Monsters in Map have #% increased Pack Size	15 to 30	TowerAugmentation
+ExpeditionFrozenBosses	suffix	Expeditions contain # Additional Boss encased in ice in Map	1 to 1	TowerAugmentation
+ExpeditionAdditionalSentinels	suffix	Expeditions contain # Additional Verisium Sentries in Map	1 to 2	TowerAugmentation
+ExpeditionVaalRemnants	suffix	Expeditions contain # Vaal Relics in Map	1 to 2	TowerAugmentation
+ExpeditionBuriedStrongboxes	suffix	Expeditions contain # buried Strongboxes in Map	1 to 2	TowerAugmentation
+ExpeditionChanceForTwinnedElites	suffix	Expeditions have +#% Surpassing chance to Duplicate Runic Monsters in Map	30 to 40	TowerAugmentation
+ExpeditionChanceForVerisiumRemnant	suffix	Expeditions have +#% Surpassing chance to contain an additional Verisium Remnant	30 to 40	TowerAugmentation
+RitualDeferSpeed	suffix	Favours Deferred at Ritual Altars in Map reappear #% sooner	25 to 40	TowerAugmentation
+RitualChanceForNoCost	suffix	Favours Rerolled at Ritual Altars in Map have #% chance to cost no Tribute	3 to 6	TowerAugmentation
+MapBossExperience	suffix	Map Bosses grant #% increased Experience	40 to 80	TowerAugmentation
+MapBossAdditionalSpirit	suffix	Map contains # additional Azmeri Spirits	1 to 2	TowerAugmentation
+MapBossAdditionalEssence	suffix	Map contains # additional Essences	1 to 2	TowerAugmentation
+MapBossAdditionalShrine	suffix	Map contains # additional Shrines	1 to 2	TowerAugmentation
+MapBossAdditionalStrongbox	suffix	Map contains # additional Strongboxes	1 to 2	TowerAugmentation
+ExpeditionRunicMonsters	suffix	Map contains #% increased number of Runic Monster Markers	15 to 25	TowerAugmentation
+AbyssAdditionalChance	suffix	Map contains an additional Abyss		TowerAugmentation
+MapAdditionalShrine	suffix	Map contains an additional Shrine		TowerAugmentation
+MapAdditionalStrongbox	suffix	Map contains an additional Strongbox		TowerAugmentation
+MapAdditionalModifier	suffix	Map has # additional random Modifier	1 to 1	TowerAugmentation
+Abyss4AdditionalChance	suffix	Map has #% chance to contain four additional Abysses	20 to 40	TowerAugmentation
+MapAdditionalSpiritChance	suffix	Map has #% increased chance to contain Azmeri Spirits	70 to 100	TowerAugmentation
+MapAdditionalEssenceChance	suffix	Map has #% increased chance to contain Essences	70 to 100	TowerAugmentation
+MapAdditionalExileChance	suffix	Map has #% increased chance to contain Rogue Exiles	70 to 100	TowerAugmentation
+MapAdditionalShrineChance	suffix	Map has #% increased chance to contain Shrines	70 to 100	TowerAugmentation
+MapAdditionalStrongboxChance	suffix	Map has #% increased chance to contain Strongboxes	70 to 100	TowerAugmentation
+MapStoneCircleChance	suffix	Map has #% increased chance to contain a Summoning Circle	70 to 100	TowerAugmentation
+RitualTributeIncrease	suffix	Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute	18 to 30	TowerAugmentation
+ExpeditionIncreasedVerisium	suffix	Monsters from Verisium Remnants drop #% increased Verisium	15 to 25	TowerAugmentation
+RitualRerollCostIncrease	suffix	Rerolling Favours at Ritual Altars in Map costs #% reduced Tribute	20 to 30	TowerAugmentation
+RitualRareMonsters	suffix	Revived Monsters from Ritual Altars in Map have #% increased chance to be Magic	35 to 70	TowerAugmentation
+RitualMagicMonsters	suffix	Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare	25 to 40	TowerAugmentation
+RitualAdditionalReroll	suffix	Ritual Altars in Map allow rerolling Favours # additional times	1 to 3	TowerAugmentation
+RitualOmenChance	suffix	Ritual Favours in Map have #% increased chance to be Omens	35 to 70	TowerAugmentation
+DeliriumRareMonsterPause	suffix	Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for # seconds	3 to 5	TowerAugmentation
+ExpeditionUnearthedRares	suffix	The first # unearthed Runic Monsters will be Rare Monsters in Map	1 to 2	TowerAugmentation
+MapAdditionalUniqueMonsterModifier	suffix	Unique Monsters have # additional Rare Modifier	1 to 1	TowerAugmentation
+BreachBossChance	suffix	Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht	20 to 50	TowerAugmentation
+BreachAdditionalRares	suffix	Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised	1 to 2	TowerAugmentation
+Expedition2RunicModPassoverChance	suffix	Verisium Remnants have +#% chance to add an additional Runic Modifier in Map	25 to 35	TowerAugmentation
+BreachWombgiftLevelChance	suffix	Wombgifts have #% chance to drop one Level higher in Map	10 to 30	TowerAugmentation
+HazardAreaOfEffect	prefix	#% increased Hazard Area of Effect	10 to 20	TrapTool
+TrapAdditionalCooldown	prefix	Skills which Throw Traps have +# Cooldown Use	1 to 1	TrapTool
+TrapRearmChance	prefix	Traps have #% Surpassing Chance to Rearm	15 to 25	TrapTool
+TrapCooldownRecoveryAndDuration	suffix	#% increased Cooldown Recovery Rate for throwing Traps	15 to 25	TrapTool
+TrapCooldownRecoveryWeapon	suffix	#% increased Cooldown Recovery Rate for throwing Traps	15 to 38	TrapTool
+IncreasedCriticalStrikeChanceForAmbushingHits	suffix	#% increased Critical Hit chance with Ambushing Skills	30 to 40	TrapTool
+HazardImmobilisationBuildup	suffix	#% increased Hazard Immobilisation buildup	20 to 30	TrapTool
+AmbushImmobilisationBuildup	suffix	#% increased Immobilisation Buildup with Ambushing Skills	25 to 35	TrapTool
+GlobalIncreaseTrapSkillGemLevelWeapon	suffix	+# to Level of all Trap Skills	1 to 5	TrapTool
+TrapGlobalLimit	suffix	+# to Trap Limit	1 to 2	TrapTool
+AdditionalFreezeConsumption	suffix	Freeze you inflict can be Consumed +# times before being removed	1 to 1	TrapTool,Warstaff
+VampiricSandDisks	suffix	Your Sand Disks are Vampiric / Trigger Blood Pool when your Sand Disks expire		Two Hand Sword
+CharmIncreasedDuration	prefix	#% increased Duration	16 to 40	UtilityFlask
+CharmGuardWhileActive	prefix	Also grants # Guard	44 to 500	UtilityFlask
+CharmGainLifeOnUse	prefix	Recover # Life when Used	8 to 350	UtilityFlask
+CharmGainManaOnUse	prefix	Recover # Mana when Used	16 to 300	UtilityFlask
+DamageOverTime	prefix	#% increased Damage over Time	74 to 89	Wand
+CasterElementalDamagePercent	prefix	#% increased Elemental Damage	74 to 89	Wand
+WandMoreSpellDamage	prefix	#% more Spell Damage	20 to 57	Wand
+WandMoreSpellDamageManaHybrid	prefix	#% more Spell Damage / +# to maximum Mana	9 to 28; 17 to 45	Wand
+DamageasExtraPhysical	prefix	Gain #% of Damage as Extra Physical Damage	15 to 33	Wand
+AbyssMinionAndMoreSpellDamageHybridWand	prefix	Minions deal #% increased Damage / #% more Spell Damage	55 to 64; 33 to 37	Wand
+CastSpeedPerDifferentSpellCastRecently	suffix	#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently	3 to 5	Wand
+CastSpeedOnFullMana	suffix	#% increased Cast Speed while on Full Mana	26 to 36	Wand
+SpellLifeCostPercentAndSkillCostEfficiency	suffix	#% of Spell Mana Cost Converted to Life Cost / #% increased Cost Efficiency	15 to 25; 5 to 10	Wand
+ArmourBreakPercentOnSpellCrit	suffix	Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt	11 to 18	Wand
+HinderedEnemiesTakeIncreasedChaosDamage	suffix	Enemies Hindered by you take #% increased Chaos Damage	4 to 7	Wand
+HinderedEnemiesTakeIncreasedElementalDamage	suffix	Enemies Hindered by you take #% increased Elemental Damage	4 to 7	Wand
+HinderedEnemiesTakeIncreasedPhysicalDamage	suffix	Enemies Hindered by you take #% increased Physical Damage	4 to 7	Wand
+ColdDamageFreezeBuildupHybrid	prefix	#% increased Cold Damage / #% increased Freeze Buildup	86 to 99; 14 to 23	Warstaff
+FireDamageIgniteMagnitudeHybrid	prefix	#% increased Fire Damage / #% increased Ignite Magnitude	86 to 99; 14 to 23	Warstaff
+LightningDamageShockMagnitudeHybrid	prefix	#% increased Lightning Damage / #% increased Magnitude of Shock you inflict	86 to 99; 14 to 23	Warstaff
+DazeBuildup	suffix	#% chance to Daze on Hit	1 to 20	Warstaff
+ChanceToGenerateAdditionalCombo	suffix	#% chance to build an additional Combo on Hit	20 to 60	Warstaff
+SkillUseRecoverPercentLifeOnExpendingTenCombo	suffix	Recover #% of Maximum Life when you expend at least 10 Combo	6 to 12	Warstaff
+SkillUseRecoverPercentManaOnExpendingTenCombo	suffix	Recover #% of Maximum Mana when you expend at least 10 Combo	4 to 6	Warstaff

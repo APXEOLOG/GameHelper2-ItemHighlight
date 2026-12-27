@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <NoWarn>1701;1702;1591</NoWarn>
+    <!-- Release version: the git tag must be v$(Version). -->
+    <Version>0.7.0</Version>
+    <!-- Opts into GameHelper2's packaging (Plugins/Directory.Build.targets, v3.0.9+): generates
+         plugin.json and the zip, and stages the plugin into GameHelper's output. -->
+    <PluginRepository>https://github.com/APXEOLOG/GameHelper2-ItemHighlight</PluginRepository>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\GameHelper\GameHelper.csproj" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Data.tsv" LogicalName="ItemHighlight.Data.tsv" />
+    <!-- Orb pictures, from the game's own files. -->
+    <EmbeddedResource Include="icons\*.webp" LogicalName="%(Filename)" />
+    <!-- test is a separate program: it checks the rules and draws sample cells into a picture. -->
+    <Compile Remove="test\**" />
+    <InternalsVisibleTo Include="test" />
+    <None Update="LICENSE" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
